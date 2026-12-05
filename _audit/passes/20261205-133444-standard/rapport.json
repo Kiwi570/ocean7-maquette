@@ -1,0 +1,2090 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne:nth-of-type(1) « PISCINE »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne:nth-of-type(1) > span « PISCINE »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne:nth-of-type(2) « ET PLAGE »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne:nth-of-type(2) > span « ET PLAGE »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne.oa-ligne--jaune:nth-of-type(3) « AUX PIEDS »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne.oa-ligne--jaune:nth-of-type(3) > span « AUX PIEDS »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.oa-texte:nth-of-type(1) > h1.oa-titre > span.oa-ligne:nth-of-type(1) > span « PISCINE »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#debut > div.oa-texte:nth-of-type(1) > p.surtitre.oa-surtitre « BIARRITZ · RÉSIDENCE VICTORIA SURF · 7E ÉTAGE »",
+      "lieux": [
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#residence > div.asc:nth-of-type(3) > div.asc-afficheur:nth-of-type(1) > span.asc-chiffre:nth-of-type(2) « 0 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#residence > div.asc:nth-of-type(3) > div.asc-afficheur:nth-of-type(1) > span.asc-fleche:nth-of-type(1) « ▼ »",
+      "lieux": [
+        "768×1024 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.asc:nth-of-type(3) > div.asc-boutons:nth-of-type(2) > button.asc-bouton:nth-of-type(1) > span.asc-nom:nth-of-type(2) « STUDIO »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.asc:nth-of-type(3) > div.asc-boutons:nth-of-type(2) > button.asc-bouton:nth-of-type(2) > span.asc-nom:nth-of-type(2) « HALL »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.asc:nth-of-type(3) > div.asc-boutons:nth-of-type(2) > button.asc-bouton:nth-of-type(3) > span.asc-nom:nth-of-type(2) « PISCINE »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.asc:nth-of-type(3) > div.asc-boutons:nth-of-type(2) > button.asc-bouton:nth-of-type(4) > span.asc-nom:nth-of-type(2) « PLAGE »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "195 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article#niveau-hall > div.niveau-texte > a.lien-fleche « Arrivée, codes, horaires »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par section#reperes « OCEAN 7 EN QUATRE REPÈRES 27 m² Un studio, et une  »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "article#niveau-studio > div.niveau-texte > h3.niveau-titre « Le studio »",
+      "lieux": [
+        "768×1024 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "159 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "article#niveau-studio > div.niveau-texte > a.lien-fleche « Voir l'appartement »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "192 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "article#niveau-piscine > div.niveau-texte > a.lien-fleche « La résidence en photos »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "178 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "article#niveau-plage > div.niveau-texte > a.lien-fleche « Voir les disponibilités »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(2) « ONGI ETORRI »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(1) « BIENVENUE »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(3) « WELCOME »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(1) « BIENVENUE »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(4) « ДОБРО ПОЖАЛОВАТЬ »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(1) « BIENVENUE »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(5) « BIENVENIDOS »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(1) « BIENVENUE »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(6) « WILLKOMMEN »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(1) « BIENVENUE »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(3) « WELCOME »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(2) « ONGI ETORRI »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(4) « ДОБРО ПОЖАЛОВАТЬ »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(2) « ONGI ETORRI »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(5) « BIENVENIDOS »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(2) « ONGI ETORRI »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(6) « WILLKOMMEN »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(2) « ONGI ETORRI »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(4) « ДОБРО ПОЖАЛОВАТЬ »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(3) « WELCOME »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(5) « BIENVENIDOS »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(3) « WELCOME »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(6) « WILLKOMMEN »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(3) « WELCOME »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(5) « BIENVENIDOS »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(4) « ДОБРО ПОЖАЛОВАТЬ »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(6) « WILLKOMMEN »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(4) « ДОБРО ПОЖАЛОВАТЬ »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(6) « WILLKOMMEN »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#hotes > div.hotes-texte > p.bienvenue:nth-of-type(2) > span.bienvenue-mot:nth-of-type(5) « BIENVENIDOS »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec h2#moment-titre « APPUYEZ SUR 7 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#residence > div.moment-tete:nth-of-type(1) > p.surtitre:nth-of-type(1) « DU LIT À LA VAGUE »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte:nth-of-type(1) > p.surtitre.po-surtitre:nth-of-type(1) « Erreur 404 »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.introuvable-texte:nth-of-type(1) > h1.po-titre > span.po-ligne « CETTE PAGE A PRIS LE LARGE »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.introuvable-texte:nth-of-type(1) > h1.po-titre > span.po-ligne > span « CETTE PAGE A PRIS LE LARGE »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.introuvable-texte:nth-of-type(1) > h1.po-titre > span.po-ligne > span « CETTE PAGE A PRIS LE LARGE »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte:nth-of-type(1) > p.surtitre.po-surtitre:nth-of-type(1) « ERREUR 404 »",
+      "lieux": [
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1920×1080 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.2 px",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.ruban24:nth-of-type(2) > div.ruban24-bandes:nth-of-type(1) > span.bande.bande--aucun:nth-of-type(1) > b « Avec les hôtes »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.po-texte > h1.po-titre > span.po-ligne « 27 M², TOUT EST LÀ »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.po-texte > h1.po-titre > span.po-ligne > span « 27 M², TOUT EST LÀ »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec article#sejour > div.piece-texte > h3 « CHAMBRE-SÉJOUR »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article#sejour > div.piece-texte > p.piece-num « 01 »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec article#cuisine > div.piece-texte > h3 « COIN CUISINE »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article#cuisine > div.piece-texte > p.piece-num « 02 »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec article#bain > div.piece-texte > h3 « SALLE DE BAIN ET TOILETTES »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article#bain > div.piece-texte > p.piece-num « 03 »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec article#plage > div.piece-texte > h3 « LE PLACARD DE PLAGE »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "article#plage > div.piece-texte > p.piece-num « 04 »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ruban24:nth-of-type(2) > div.ruban24-bandes:nth-of-type(1) > span.bande.bande--25:nth-of-type(2) > b « 25 € »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.ruban24:nth-of-type(2) > div.ruban24-bandes:nth-of-type(1) > span.bande.bande--aucun:nth-of-type(1) > b « Avec les hôtes »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.po-texte > h1.po-titre > span.po-ligne > span « 27 M², TOUT EST LÀ »",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > div.po-texte > p.surtitre.po-surtitre:nth-of-type(1) « L'APPARTEMENT · 7E ÉTAGE »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.po-plein-carte.fond-bleu > h1.po-titre > span.po-ligne « ICI, TOUT SE FAIT À PIED »",
+      "etape": "mesures",
+      "page": "/biarritz-acces",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.po-plein-carte.fond-bleu > h1.po-titre > span.po-ligne > span « ICI, TOUT SE FAIT À PIED »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.po-plein-carte.fond-bleu > h1.po-titre > span.po-ligne > span « ICI, TOUT SE FAIT À PIED »",
+      "etape": "mesures",
+      "page": "/biarritz-acces",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > div.po-plein-carte.fond-bleu > p.surtitre.po-surtitre:nth-of-type(1) « BIARRITZ & ACCÈS »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.po-chiffre-texte:nth-of-type(1) > h1.po-titre.po-titre--chiffre > span.po-ligne « 28 AVIS, ET DEUX HÔTES »",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "span.po-ligne > span > span.grand-chiffre > span.grand-chiffre-n « 28 »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.po-chiffre-texte:nth-of-type(1) > h1.po-titre.po-titre--chiffre > span.po-ligne « 28 AVIS, ET DEUX HÔTES »",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.po-chiffre-texte:nth-of-type(1) > h1.po-titre.po-titre--chiffre > span.po-ligne > span « 28 AVIS, ET DEUX HÔTES »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec span.po-ligne > span > span.grand-chiffre > span.grand-chiffre-n « 28 »",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#debut > div.po-chiffre-texte:nth-of-type(1) > p.surtitre.po-surtitre:nth-of-type(1) « HÔTES & AVIS »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.po-chiffre-texte:nth-of-type(1) > h1.po-titre.po-titre--chiffre > span.po-ligne > span « 28 AVIS, ET DEUX HÔTES »",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#debut > div.po-chiffre-texte:nth-of-type(1) > p.surtitre.po-surtitre:nth-of-type(1) « HÔTES & AVIS »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "24 × 24 px",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "input#f-bebe",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "24 × 24 px",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "input#f-literie",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "24 × 24 px",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "input#f-transfert",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "24 × 24 px",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "input#f-bagagerie",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.po-perdu-texte > h1.po-titre > span.po-ligne « VOTRE CODE VOUS ATTEND »",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.po-perdu-texte > h1.po-titre > span.po-ligne > span « VOTRE CODE VOUS ATTEND »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.po-perdu-texte > h1.po-titre > span.po-ligne > span « VOTRE CODE VOUS ATTEND »",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.po-perdu-texte > p.surtitre.po-surtitre:nth-of-type(1) « RÉSERVER & CONTACT »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-plein-carte.fond-bleu > p.po-bloc.po-actions « Comment venir Gare à 3,5 km · aéroport à »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-plein-carte.fond-bleu > p.po-bloc.po-actions > a.bouton « Comment venir »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-plein-carte.fond-bleu > p.po-bloc.po-actions > span.po-info « Gare à 3,5 km · aéroport à 3,4 km »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/hotes-avis",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-chiffre-texte > p.po-bloc.po-info « Notes de 7 à 10 sur 10 · Booking, Airbnb »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-perdu-texte > p.po-bloc.po-actions « Faire ma demande Réserver en ligne (Ello »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-perdu-texte > p.po-bloc.po-actions > a.bouton « Faire ma demande »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-perdu-texte > p.po-bloc.po-actions > a.lien-fleche « Réserver en ligne (Elloha) »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.surtitre.po-surtitre « L'appartement · 7e étage »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-cote « Un studio-appartement rénové, classé meu »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-bloc.po-actions « Voir les disponibilités Jusqu'à 3 adulte »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > a.bouton « Voir les disponibilités »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > span.po-info « Jusqu'à 3 adultes et 1 bébé »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "retour avant : image isolée différente (flash)",
+      "detail": "à 77 ms (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/appartement",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement → /biarritz-acces",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-plein-carte.fond-bleu > p.po-bloc.po-actions « Comment venir Gare à 3,5 km · aéroport à »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement → /biarritz-acces",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-plein-carte.fond-bleu > p.po-bloc.po-actions > a.bouton « Comment venir »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement → /biarritz-acces",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-plein-carte.fond-bleu > p.po-bloc.po-actions > span.po-info « Gare à 3,5 km · aéroport à 3,4 km »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.surtitre.po-surtitre « L'appartement · 7e étage »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-cote « Un studio-appartement rénové, classé meu »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-bloc.po-actions « Voir les disponibilités Jusqu'à 3 adulte »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > a.bouton « Voir les disponibilités »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/biarritz-acces → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > span.po-info « Jusqu'à 3 adultes et 1 bébé »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/hotes-avis → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-cote « Un studio-appartement rénové, classé meu »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/hotes-avis → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-bloc.po-actions « Voir les disponibilités Jusqu'à 3 adulte »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/hotes-avis → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > a.bouton « Voir les disponibilités »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/hotes-avis → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > span.po-info « Jusqu'à 3 adultes et 1 bébé »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-cote « Un studio-appartement rénové, classé meu »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-bloc.po-actions « Voir les disponibilités Jusqu'à 3 adulte »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > a.bouton « Voir les disponibilités »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/reserver → /appartement",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > span.po-info « Jusqu'à 3 adultes et 1 bébé »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-texte > p.po-bloc.po-actions « Voir les disponibilités Jusqu'à 3 adulte »",
+      "lieux": [
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > a.bouton « Voir les disponibilités »",
+      "lieux": [
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "film",
+      "selecteur": "div.po-texte > p.po-bloc.po-actions > span.po-info « Jusqu'à 3 adultes et 1 bébé »",
+      "lieux": [
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/appartement → /biarritz-acces",
+      "taille": "390×844",
+      "mode": "film",
+      "selecteur": "section#debut > div.po-plein-carte.fond-bleu > p.po-cote « La résidence Victoria Surf donne sur la  »",
+      "lieux": [
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/appartement",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin.bande-fin.conteneur",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/biarritz-acces",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.po-plein.ecran",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/biarritz-acces",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin.bande-fin.conteneur",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/hotes-avis",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin.bande-fin.conteneur",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/reserver",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.po-perdu.ecran",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "reserver.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#reperes « OCEAN 7 EN QUATRE REPÈRES 27 m² Un studio, et une  »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#tarifs « TARIFS PAR NUIT DÈS 90 € LA NUIT Le prix dépend de »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#avis « ILS Y ONT DORMI 28 AVIS, PRESQUE TOUS À 10 Venus d »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#fin « ARRIVÉE AUTONOME VOTRE CODE VOUS ATTEND AU 7E Choi »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#niveau-hall > div.niveau-texte > p.niveau-surtitre « REZ-DE-CHAUSSÉE »",
+      "lieux": [
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "article#niveau-piscine > div.niveau-texte > p.niveau-surtitre « RÉSIDENCE VICTORIA SURF »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#services « SERVICES LES PETITS PLUS, ET LEUR PRIX À demander  »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/appartement",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « DÈS 90 € LA NUIT Taxe de séjour comprise, ménage e »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/biarritz-acces",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#venir « VENIR TRAIN, AVION, VOITURE TRAIN GARE DE BIARRITZ »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/biarritz-acces",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#stationner « STATIONNER OÙ LAISSER LA VOITURE Arrêt minute deva »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/biarritz-acces",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#se-deplacer « SE DÉPLACER SANS VOITURE, SANS SOUCI À PIED Tout B »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/biarritz-acces",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « LE 7E ÉTAGE VOUS ATTEND Arrivée autonome dès 15 h, »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#hotes « QUI SOMMES-NOUS ? UN GÉOGRAPHE ET UNE ARTISTE PEIN »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#avis « LES AVIS CE QU'ILS RETIENNENT Avis résumés : les t »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#themes « CE QUI REVIENT QUATRE MOTS, ENCORE ET ENCORE L'EMP »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/hotes-avis",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#fin « À VOTRE TOUR Christian et Luda répondent en frança »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.po-perdu-texte > p.po-bloc.po-info:nth-of-type(4) « Dès 90 € la nuit · taxe de séjour comprise »",
+      "lieux": [
+        "320×568 normal",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs « TARIFS PAR NUIT CINQ SAISONS, DEUX TARIFS SAISON 1 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#demande « DEMANDE DE SÉJOUR VOS DATES, VOS OPTIONS Formulair »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#annulation « CONDITIONS SI VOS PLANS CHANGENT 180 j 5 j J TARIF »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#faq « QUESTIONS PRATIQUES AVANT DE VENIR À quelle heure  »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#contact « CONTACT UNE QUESTION ? FRANÇAIS, ANGLAIS 07 87 61  »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/reserver",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#annulation « CONDITIONS SI VOS PLANS CHANGENT 180 j 11 j 5 j J  »",
+      "lieux": [
+        "768×1024 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 86 ms (différence 21 %) (films/retour-arrière-390.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "retour arrière",
+      "lieux": [
+        "390×844 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.6 %), voir comparaisons/rechargement-biarritz-acces-*.png",
+      "etape": "parcours",
+      "page": "/biarritz-acces",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "tampons-notes : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/hotes-avis",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ul.avis-liste",
+      "lieux": [
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 66,
+    "balayage": 5,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 6,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 9,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 3,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 20,
+    "souris immobile": 1,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 5 étape(s) notée(s), 37 min de travail pour 90 min de budget, 43 min d’attente de l’utilisateur.",
+    "Journal : « plans, images du site (pas de document Grok : photos du client suffisantes) » 7 min pour 5 prévues.",
+    "Audit standard : étapes lourdes sur /, /appartement, /biarritz-acces, /hotes-avis, /reserver.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2779 ms depuis le premier octet",
+    "Ouverture /appartement (1366×768) : 2618 ms depuis le premier octet",
+    "Ouverture /biarritz-acces (1366×768) : 2560 ms depuis le premier octet",
+    "Ouverture /hotes-avis (1366×768) : 2625 ms depuis le premier octet",
+    "Ouverture /reserver (1366×768) : 2638 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2820 ms depuis le premier octet",
+    "Ouverture /appartement (390×844) : 2573 ms depuis le premier octet",
+    "Ouverture /biarritz-acces (390×844) : 2593 ms depuis le premier octet",
+    "Ouverture /hotes-avis (390×844) : 2631 ms depuis le premier octet",
+    "Ouverture /reserver (390×844) : 2656 ms depuis le premier octet",
+    "Bords de l’écran : 441 images d’intro, 18 de voile et 129 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /hotes-avis : aucun effet ScrollTrigger, rien à recalculer.",
+    "Changements de hauteur /reserver : aucun effet ScrollTrigger, rien à recalculer.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /appartement : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /biarritz-acces : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /hotes-avis : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /reserver : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 397, tâche la plus longue 0 ms",
+    "Fluidité /appartement 1366×768 (molette) : 0 % d'images lentes sur 383, tâche la plus longue 0 ms",
+    "Fluidité /biarritz-acces 1366×768 (molette) : 0 % d'images lentes sur 278, tâche la plus longue 0 ms",
+    "Fluidité /hotes-avis 1366×768 (molette) : 0 % d'images lentes sur 234, tâche la plus longue 0 ms",
+    "Fluidité /reserver 1366×768 (molette) : 0 % d'images lentes sur 288, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1447, tâche la plus longue 0 ms",
+    "Fluidité /appartement 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /biarritz-acces 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Fluidité /hotes-avis 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms",
+    "Fluidité /reserver 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 10 section(s) sur 10 bougent au défilement",
+    "mouvement /appartement 1366×768 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement /biarritz-acces 1366×768 : 5 section(s) sur 7 bougent au défilement",
+    "mouvement /hotes-avis 1366×768 : 4 section(s) sur 5 bougent au défilement",
+    "mouvement /reserver 1366×768 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement / 390×844 : 10 section(s) sur 10 bougent au défilement",
+    "mouvement /appartement 390×844 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement /biarritz-acces 390×844 : 5 section(s) sur 7 bougent au défilement",
+    "mouvement /hotes-avis 390×844 : 4 section(s) sur 5 bougent au défilement",
+    "mouvement /reserver 390×844 : 5 section(s) sur 6 bougent au défilement",
+    "Vitesse / : 0.52 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /appartement : 0.34 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /biarritz-acces : 0.32 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /hotes-avis : 0.26 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /reserver : 0.37 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

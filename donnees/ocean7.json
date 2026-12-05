@@ -1,0 +1,670 @@
+{
+ "niveaux": [
+  {
+   "id": "studio",
+   "bouton": "7",
+   "nom": "Studio",
+   "niveau": 7,
+   "surtitre": "7e étage",
+   "titre": "Le studio",
+   "faits": [
+    "27 m² et une terrasse plein est",
+    "Vue à 180° sur la ville, jusqu'à la Rhune",
+    "Lit Queen size 160 × 200 et canapé convertible",
+    "Jusqu'à 3 adultes et 1 bébé"
+   ],
+   "image": "studio-salon",
+   "alt": "La pièce à vivre du studio, lit Queen size et fenêtre lumineuse",
+   "lien": "appartement",
+   "lienTexte": "Voir l'appartement"
+  },
+  {
+   "id": "hall",
+   "bouton": "0",
+   "nom": "Hall",
+   "niveau": 0,
+   "surtitre": "Rez-de-chaussée",
+   "titre": "Le hall",
+   "faits": [
+    "Arrivée autonome dès 15 h, à l'heure de votre choix",
+    "Codes envoyés par WhatsApp dans les 24 h avant",
+    "Entrée par code de 19 h à 8 h, dimanches et fériés",
+    "Viennoiseries à commander la veille, livrées au hall"
+   ],
+   "image": "hall",
+   "alt": "Le hall d'entrée principal de la résidence Victoria Surf",
+   "lien": "reserver",
+   "ancre": "faq",
+   "lienTexte": "Arrivée, codes, horaires"
+  },
+  {
+   "id": "piscine",
+   "bouton": "P",
+   "nom": "Piscine",
+   "niveau": 0,
+   "surtitre": "Résidence Victoria Surf",
+   "titre": "La piscine",
+   "faits": [
+    "Piscine extérieure, privée et sécurisée",
+    "Ouverte de juin à septembre",
+    "Le même code que l'entrée de la résidence"
+   ],
+   "image": "piscine",
+   "alt": "La piscine extérieure de la résidence, le Palais au fond",
+   "lien": "appartement",
+   "ancre": "residence",
+   "lienTexte": "La résidence en photos"
+  },
+  {
+   "id": "plage",
+   "bouton": "−1",
+   "nom": "Plage",
+   "niveau": -1,
+   "surtitre": "Niveau −1",
+   "titre": "La Grande Plage",
+   "faits": [
+    "Sortie côté plage, au pied de la résidence",
+    "Surf et baignade sur la Grande Plage",
+    "Parasol, tapis et jeux de plage dans le placard du studio"
+   ],
+   "image": "surfeur",
+   "alt": "Un surfeur au bord de l'eau sur la Grande Plage",
+   "lien": "reserver",
+   "ancre": "demande",
+   "lienTexte": "Voir les disponibilités"
+  }
+ ],
+ "saisons": [
+  {
+   "nom": "Basse saison",
+   "deux": 90,
+   "trois": 105
+  },
+  {
+   "nom": "Moyenne saison",
+   "deux": 125,
+   "trois": 138
+  },
+  {
+   "nom": "Vacances",
+   "deux": 140,
+   "trois": 158
+  },
+  {
+   "nom": "Haute saison",
+   "deux": 160,
+   "trois": 178
+  },
+  {
+   "nom": "Très haute saison",
+   "deux": 180,
+   "trois": 198
+  }
+ ],
+ "pieces": [
+  {
+   "id": "sejour",
+   "titre": "Chambre-séjour",
+   "image": "chambre-soir",
+   "alt": "La pièce à vivre le soir, lampes de chevet allumées",
+   "liste": [
+    "Lit Queen size Simmons 160 × 200, literie de qualité hôtelière, draps en percale",
+    "Canapé convertible 105 × 195 pour un 3e voyageur ou un enfant",
+    "Télévision : TNT, Netflix et Prime Video",
+    "WiFi gratuit jusqu'à 1 Gb/s en réception, 800 Mb/s en envoi",
+    "Ventilateur et rafraîchisseur d'air pour l'été",
+    "Coffre-fort pour papiers, tablette et ordinateur 14\""
+   ]
+  },
+  {
+   "id": "cuisine",
+   "titre": "Coin cuisine",
+   "image": "studio-cuisine",
+   "alt": "Le coin cuisine du studio",
+   "liste": [
+    "Lave-vaisselle, réfrigérateur et compartiment congélateur",
+    "Deux plaques à induction, four combiné micro-ondes, hotte",
+    "Machine à café Nespresso, bouilloire, grille-pain",
+    "Mixeur plongeant et presse-agrumes",
+    "Vaisselle, casseroles, poêles, marmite, ustensiles",
+    "Condiments, huile et produits de nettoyage"
+   ]
+  },
+  {
+   "id": "bain",
+   "titre": "Salle de bain et toilettes",
+   "image": "studio-bain",
+   "alt": "La salle de bain rénovée du studio",
+   "liste": [
+    "Salle de bain rénovée : baignoire avec poignée, douche",
+    "Lave-linge, sèche-cheveux, sèche-serviettes",
+    "Peignoirs, serviettes, draps de bain et de plage",
+    "Savon, gel douche et consommables",
+    "Toilettes indépendantes, WC japonais"
+   ]
+  },
+  {
+   "id": "plage",
+   "titre": "Le placard de plage",
+   "image": "placard-plage",
+   "alt": "Parapluie, parasol et tapis de plage dans le placard",
+   "liste": [
+    "Parasol, tapis et jeux de plage",
+    "Parapluie, au cas où",
+    "Guides, livres, revues et BD",
+    "Fer, petite table à repasser et défroisseur vapeur",
+    "Étendoir à linge"
+   ]
+  }
+ ],
+ "galerie": [
+  {
+   "image": "studio-lit",
+   "alt": "Lit fait au carré, serviettes roulées",
+   "ratio": "4/3"
+  },
+  {
+   "image": "vue-toits",
+   "alt": "Vue plongeante sur les toits de Biarritz depuis le 7e étage",
+   "ratio": "3/4"
+  },
+  {
+   "image": "petit-dejeuner",
+   "alt": "Petit-déjeuner sur la terrasse",
+   "ratio": "9/16"
+  },
+  {
+   "image": "coin-repas",
+   "alt": "Le coin repas et sa table en verre",
+   "ratio": "4/3"
+  },
+  {
+   "image": "coin-lecture",
+   "alt": "Le canapé convertible, coin lecture",
+   "ratio": "3/4"
+  },
+  {
+   "image": "studio-salon",
+   "alt": "La pièce à vivre en plein jour",
+   "ratio": "4/3"
+  }
+ ],
+ "services": [
+  {
+   "titre": "Transfert gare ou aéroport",
+   "prix": "15 à 25 €",
+   "texte": "Accueil à l'aéroport ou à la gare de Biarritz, trajet et installation. Un transfert de jour offert pour un séjour de plus de 7 jours.",
+   "id": "transfert"
+  },
+  {
+   "titre": "Animaux bienvenus",
+   "prix": "5 € / nuit",
+   "texte": "Chiens, chats et poissons rouges, jusqu'à 2 animaux. Ou 20 € par séjour, à régler sur place.",
+   "id": "animaux"
+  },
+  {
+   "titre": "Équipement bébé",
+   "prix": "Gratuit",
+   "texte": "Lit parapluie, chaise haute et baignoire sur demande. Literie bébé en option : 15 € par séjour.",
+   "id": "bebe"
+  },
+  {
+   "titre": "Bagagerie",
+   "prix": "12 €",
+   "texte": "Votre train part bien après 11 h ? Vos bagages sont gardés, puis livrés à votre départ.",
+   "id": "bagagerie"
+  },
+  {
+   "titre": "Linge et ménage",
+   "prix": "Inclus",
+   "texte": "Ménage avant l'arrivée et au départ, linge de lit et serviettes fournis. Changement en cours de séjour : 25 € (1 ou 2 pers.), 40 € (3 pers.).",
+   "id": "menage"
+  },
+  {
+   "titre": "Viennoiseries",
+   "prix": "La veille",
+   "texte": "Commandez la veille auprès de Victoria Management : pain et viennoiseries vous attendent dans le hall.",
+   "id": "viennoiseries"
+  }
+ ],
+ "transferts": [
+  {
+   "de": 0,
+   "a": 4,
+   "prix": null
+  },
+  {
+   "de": 4,
+   "a": 6,
+   "prix": 25
+  },
+  {
+   "de": 6,
+   "a": 8,
+   "prix": 20
+  },
+  {
+   "de": 8,
+   "a": 18,
+   "prix": 15
+  },
+  {
+   "de": 18,
+   "a": 20,
+   "prix": 20
+  },
+  {
+   "de": 20,
+   "a": 24,
+   "prix": 25
+  }
+ ],
+ "venir": [
+  {
+   "mode": "Train",
+   "titre": "Gare de Biarritz",
+   "distance": "3,5 km",
+   "lignes": [
+    "Paris-Montparnasse : 4 h",
+    "Bordeaux : 2 h",
+    "Toulouse : 2 h 30",
+    "San Sebastián : 1 h"
+   ],
+   "bus": "Bus 5 (12 min) ou 12 (17 min), directs"
+  },
+  {
+   "mode": "Avion",
+   "titre": "Aéroport de Biarritz",
+   "distance": "3,4 km",
+   "lignes": [
+    "14 destinations en direct"
+   ],
+   "bus": "Bus 11, direct, 16 min"
+  },
+  {
+   "mode": "Voiture",
+   "titre": "A63 et A64",
+   "distance": "Sortie 4",
+   "lignes": [
+    "Arrêt minute devant le porche pour décharger"
+   ],
+   "bus": "Stationnement : voir plus bas"
+  },
+  {
+   "mode": "Taxi",
+   "titre": "Atlantic Taxis",
+   "distance": "05 59 03 18 18",
+   "lignes": [
+    "Ou le transfert d'OCEAN 7, de 15 à 25 €"
+   ],
+   "bus": "Transfert de jour offert au-delà de 7 jours"
+  }
+ ],
+ "trains": [
+  {
+   "ville": "Paris",
+   "duree": "4 h",
+   "minutes": 240
+  },
+  {
+   "ville": "Toulouse",
+   "duree": "2 h 30",
+   "minutes": 150
+  },
+  {
+   "ville": "Bordeaux",
+   "duree": "2 h",
+   "minutes": 120
+  },
+  {
+   "ville": "San Sebastián",
+   "duree": "1 h",
+   "minutes": 60
+  }
+ ],
+ "parkings": [
+  {
+   "nom": "Devant le porche",
+   "detail": "2 × 2 places, gratuites la première heure"
+  },
+  {
+   "nom": "Quartier Saint-Charles",
+   "detail": "Gratuit, à moins de 10 min à pied"
+  },
+  {
+   "nom": "Parking de la Grande Plage",
+   "detail": "Couvert, au pied de la résidence"
+  },
+  {
+   "nom": "Parking du Casino",
+   "detail": "À 290 m, bornes de recharge"
+  },
+  {
+   "nom": "Parking de la résidence",
+   "detail": "Sur disponibilité d'octobre à mi-mai, via des partenaires"
+  }
+ ],
+ "deplacer": [
+  {
+   "titre": "À pied",
+   "texte": "Tout Biarritz se fait à pied. L'office de tourisme est à 100 m."
+  },
+  {
+   "titre": "Bus Txik Txak",
+   "texte": "Arrêt « Le Palais » devant la résidence : lignes 5, 11, 12 et T1. Navettes gratuites N4 et N5."
+  },
+  {
+   "titre": "Vélos",
+   "texte": "Vélibleu en libre-service, stations Mairie et Floquet. Locations de vélos et scooters dans le quartier."
+  },
+  {
+   "titre": "Plus loin",
+   "texte": "Bayonne en T1 (34 min), Saint-Jean-de-Luz (45 min) et Hendaye (54 min) en bus puis TER."
+  }
+ ],
+ "apied": [
+  {
+   "lieu": "La Grande Plage",
+   "m": 0,
+   "texte": "Accès direct"
+  },
+  {
+   "lieu": "Piscine municipale",
+   "m": 50,
+   "texte": "50 m"
+  },
+  {
+   "lieu": "Office de tourisme",
+   "m": 100,
+   "texte": "100 m"
+  },
+  {
+   "lieu": "Théâtre Le Petit Bijou",
+   "m": 150,
+   "texte": "150 m"
+  },
+  {
+   "lieu": "Église orthodoxe Saint-Alexandre",
+   "m": 200,
+   "texte": "200 m"
+  },
+  {
+   "lieu": "Casino Barrière",
+   "m": 250,
+   "texte": "250 m"
+  },
+  {
+   "lieu": "Gare du Midi",
+   "m": 600,
+   "texte": "600 m"
+  },
+  {
+   "lieu": "Église Sainte-Eugénie",
+   "m": 700,
+   "texte": "700 m"
+  },
+  {
+   "lieu": "Aquarium",
+   "m": 1100,
+   "texte": "1,1 km"
+  },
+  {
+   "lieu": "Phare de Biarritz",
+   "m": 1200,
+   "texte": "1,2 km"
+  },
+  {
+   "lieu": "Golf de Biarritz",
+   "m": 1300,
+   "texte": "1,3 km"
+  },
+  {
+   "lieu": "Rocher de la Vierge",
+   "m": 1400,
+   "texte": "1,4 km"
+  },
+  {
+   "lieu": "Côte des Basques",
+   "m": 1500,
+   "texte": "1,5 km"
+  }
+ ],
+ "visites": [
+  {
+   "titre": "Le phare",
+   "texte": "1,2 km à pied, ou bus 12.",
+   "image": "phare-rocher",
+   "alt": "Le phare de Biarritz au-dessus des rochers"
+  },
+  {
+   "titre": "L'Hôtel du Palais",
+   "texte": "Sur la Grande Plage, à deux pas.",
+   "image": "palais-or",
+   "alt": "La façade de l'Hôtel du Palais au soleil du soir"
+  },
+  {
+   "titre": "Saint-Alexandre",
+   "texte": "L'église orthodoxe, à 200 m.",
+   "image": "eglise-orthodoxe",
+   "alt": "L'église orthodoxe Saint-Alexandre"
+  },
+  {
+   "titre": "Le Rocher de la Vierge",
+   "texte": "1,4 km le long du littoral.",
+   "image": "rocher-vierge",
+   "alt": "Le Rocher de la Vierge et la côte rocheuse"
+  },
+  {
+   "titre": "La montagne basque",
+   "texte": "Train de la Rhune à 28 km.",
+   "image": "montagne-basque",
+   "alt": "Crêtes vertes de la montagne basque"
+  }
+ ],
+ "avis": [
+  {
+   "nom": "Audrey",
+   "pays": "Irlande",
+   "plateforme": "Airbnb",
+   "date": "Juin 2026",
+   "note": "5/5",
+   "resume": "Au bord de la plage, bien équipé, propre, plein de petites attentions."
+  },
+  {
+   "nom": "Marie-Hélène",
+   "pays": "France",
+   "plateforme": "Booking",
+   "date": "Mai 2026",
+   "note": "10/10",
+   "resume": "Très propre, central, l'accès à la plage, des hôtes attentionnés."
+  },
+  {
+   "nom": "Julio",
+   "pays": "Espagne",
+   "plateforme": "Booking",
+   "date": "Janvier 2026",
+   "note": "10/10",
+   "resume": "Emplacement parfait ; sa chienne et son bébé ont été accueillis comme il faut."
+  },
+  {
+   "nom": "Alison",
+   "pays": "Angleterre",
+   "plateforme": "Booking",
+   "date": "Octobre 2025",
+   "note": "10/10",
+   "resume": "Propre, bien équipé, une literie confortable ; elle aurait aimé voir la mer."
+  },
+  {
+   "nom": "Adam",
+   "pays": "Norvège",
+   "plateforme": "Tripadvisor",
+   "date": "Octobre 2025",
+   "note": "10/10",
+   "resume": "L'emplacement, les équipements, et un hôte réactif jusqu'au bout."
+  },
+  {
+   "nom": "Bernard",
+   "pays": "Grande-Bretagne",
+   "plateforme": "Booking",
+   "date": "Septembre 2025",
+   "note": "9/10",
+   "resume": "Confortable, près de la plage, des commerces et du bus."
+  },
+  {
+   "nom": "Wadim",
+   "pays": "Pologne",
+   "plateforme": "Booking",
+   "date": "Septembre 2025",
+   "note": "10/10",
+   "resume": "Bien équipé, tout près de la Grande Plage, son chien accepté sans frais."
+  },
+  {
+   "nom": "Maria Angela",
+   "pays": "Australie",
+   "plateforme": "Booking",
+   "date": "Juin 2025",
+   "note": "10/10",
+   "resume": "Un accueil chaleureux et des boissons de bienvenue."
+  },
+  {
+   "nom": "Svitlana",
+   "pays": "Allemagne",
+   "plateforme": "Tripadvisor",
+   "date": "Juillet 2025",
+   "note": "10/10",
+   "resume": "Cosy, bien équipé, l'océan juste en bas, des hôtes très réactifs."
+  },
+  {
+   "nom": "Ewa",
+   "pays": "",
+   "plateforme": "Booking",
+   "date": "Décembre 2024",
+   "note": "9/10",
+   "resume": "Joliment décoré, propre, des échanges faciles par messages."
+  },
+  {
+   "nom": "Camille",
+   "pays": "France",
+   "plateforme": "Google",
+   "date": "Avril 2024",
+   "note": "5/5",
+   "resume": "Bien décoré, au centre : tout se fait à pied."
+  },
+  {
+   "nom": "Andrew",
+   "pays": "Royaume-Uni",
+   "plateforme": "Booking",
+   "date": "Octobre 2023",
+   "note": "10/10",
+   "resume": "Des hôtes serviables, idéal pour la plage ; pas de vue sur l'océan."
+  },
+  {
+   "nom": "Wolfgang",
+   "pays": "Allemagne",
+   "plateforme": "Booking",
+   "date": "Octobre 2023",
+   "note": "10/10",
+   "resume": "Très bien équipé, très propre, à recommander."
+  },
+  {
+   "nom": "Claudia et Lucas",
+   "pays": "Brésil",
+   "plateforme": "Google",
+   "date": "Octobre 2023",
+   "note": "5/5",
+   "resume": "Une literie de qualité, des hôtes adorables : ils reviendront."
+  },
+  {
+   "nom": "Werner",
+   "pays": "Allemagne",
+   "plateforme": "Booking",
+   "date": "Août 2023",
+   "note": "8/10",
+   "resume": "Bien situé, très propre ; il aurait voulu la vue mer et la climatisation."
+  },
+  {
+   "nom": "Malika",
+   "pays": "",
+   "plateforme": "Google",
+   "date": "Août 2023",
+   "note": "5/5",
+   "resume": "Avec deux enfants : confortable, et de bons conseils de l'hôte."
+  },
+  {
+   "nom": "Valérie",
+   "pays": "Australie",
+   "plateforme": "Booking",
+   "date": "Juillet 2023",
+   "note": "7/10",
+   "resume": "Propre, mais la vue côté ville l'a déçue."
+  },
+  {
+   "nom": "Jane",
+   "pays": "Irlande",
+   "plateforme": "Booking",
+   "date": "Septembre 2022",
+   "note": "",
+   "resume": "Tout à distance de marche, une arrivée simple, des hôtes sympathiques."
+  }
+ ],
+ "faq": [
+  {
+   "q": "À quelle heure puis-je arriver ?",
+   "r": "À partir de 15 h, à l'heure de votre choix : la serrure est digitale. Le numéro de l'appartement et les codes arrivent par WhatsApp dans les 24 h qui précèdent. Départ avant 11 h."
+  },
+  {
+   "q": "Le studio a-t-il vue sur la mer ?",
+   "r": "Non : la terrasse regarde la ville et la Rhune, à 180°. La mer est en bas, avec la sortie côté plage de la résidence."
+  },
+  {
+   "q": "Combien de personnes ?",
+   "r": "Jusqu'à 3 adultes et 1 bébé : lit Queen size 160 × 200 et canapé convertible 105 × 195."
+  },
+  {
+   "q": "Mon chien peut-il venir ?",
+   "r": "Oui, jusqu'à 2 animaux : 5 € par nuit ou 20 € par séjour, à régler sur place. Merci de protéger le mobilier et de retirer les poils au départ."
+  },
+  {
+   "q": "Où me garer ?",
+   "r": "Quatre places devant le porche, gratuites la première heure, pour décharger. Ensuite : quartier Saint-Charles (gratuit, moins de 10 min à pied) ou les parkings couverts de la Grande Plage et du Casino."
+  },
+  {
+   "q": "Et si j'annule ?",
+   "r": "Tarif standard flexible : gratuit jusqu'à 6 jours avant l'arrivée, puis 100 % retenus. Tarif semaine flexible : gratuit jusqu'à 11 jours avant, 50 % de 10 à 6 jours, puis 100 %. Les offres spéciales ne sont en général pas remboursables."
+  },
+  {
+   "q": "La taxe de séjour est-elle comprise ?",
+   "r": "Oui, elle est incluse dans le montant de la réservation."
+  },
+  {
+   "q": "Le logement est-il accessible en fauteuil ?",
+   "r": "Non : la salle de bain et les toilettes ne sont pas adaptées aux personnes à mobilité réduite."
+  }
+ ],
+ "bienvenue": [
+  {
+   "lang": "fr",
+   "mot": "Bienvenue"
+  },
+  {
+   "lang": "eu",
+   "mot": "Ongi etorri"
+  },
+  {
+   "lang": "en",
+   "mot": "Welcome"
+  },
+  {
+   "lang": "ru",
+   "mot": "Добро пожаловать"
+  },
+  {
+   "lang": "es",
+   "mot": "Bienvenidos"
+  },
+  {
+   "lang": "de",
+   "mot": "Willkommen"
+  }
+ ]
+}

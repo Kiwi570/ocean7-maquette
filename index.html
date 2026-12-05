@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OCEAN 7 · Studio avec terrasse face à la Grande Plage de Biarritz</title>
+<meta name="description" content="Studio de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf : piscine de juin à septembre, sortie directe sur la Grande Plage, dès 90 € la nuit.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ocean7-maquette.vercel.app/">
+<style>:root{--fond:#F7F8F6;--texte:#0F2A3D;--voile-fond:#0F3550;--ouverture-fond:#0F3550;--menu-fond:#0F3550}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bsd-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F7F8F6">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OCEAN 7">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="OCEAN 7 · Studio avec terrasse face à la Grande Plage de Biarritz">
+<meta property="og:description" content="Studio de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf : piscine de juin à septembre, sortie directe sur la Grande Plage, dès 90 € la nuit.">
+<meta property="og:url" content="https://ocean7-maquette.vercel.app/">
+<meta property="og:image" content="https://ocean7-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OCEAN 7, piscine et plage aux pieds, tentes rayées de la Grande Plage">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VacationRental","name":"OCEAN 7","url":"https://ocean7-maquette.vercel.app/","telephone":"+33787610707","email":"info@ocean7.fr","description":"Studio-appartement de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf, face à la Grande Plage de Biarritz : piscine de juin à septembre, accès direct à la plage, jusqu'à 3 adultes et 1 bébé.","address":{"@type":"PostalAddress","streetAddress":"21 Ter avenue Édouard VII","postalCode":"64200","addressLocality":"Biarritz","addressCountry":"FR"},"checkinTime":"15:00","checkoutTime":"11:00","petsAllowed":true,"containsPlace":{"@type":"Accommodation","floorSize":{"@type":"QuantitativeValue","value":27,"unitCode":"MTK"},"occupancy":{"@type":"QuantitativeValue","maxValue":3}},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine extérieure (juin à septembre)","value":true},{"@type":"LocationFeatureSpecification","name":"Terrasse","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi","value":true}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="83"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="150" height="130" data-ouverture-objet>
+  <p class="ouverture-nom" aria-hidden="true"><span class="intro-fleche">▲</span><span class="intro-etage">0</span></p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Biarritz · 7e étage</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="OCEAN 7" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="58" height="50"><span class="visuellement-cache">OCEAN 7</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/appartement" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li><a href="/biarritz-acces" data-libelle="Biarritz &amp; accès">Biarritz &amp; accès</a></li><li><a href="/hotes-avis" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li><a href="/reserver" data-libelle="Réserver">Réserver</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/reserver#demande" data-libelle="Réserver">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/appartement" class="menu-lien" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li style="--i:2"><a href="/biarritz-acces" class="menu-lien" data-libelle="Biarritz &amp; accès">Biarritz &amp; accès</a></li><li style="--i:3"><a href="/hotes-avis" class="menu-lien" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li style="--i:4"><a href="/reserver" class="menu-lien" data-libelle="Réserver">Réserver</a></li></ul>
+  <p><a class="bouton" href="tel:+33787610707">Appeler 07 87 61 07 07</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouverture-accueil ecran" id="debut">
+  <div class="oa-texte">
+    <p class="surtitre oa-surtitre">Biarritz · Résidence Victoria Surf · 7e étage</p>
+    <h1 class="oa-titre"><span class="oa-ligne"><span>Piscine</span></span><span class="oa-ligne"><span>et plage</span></span><span class="oa-ligne oa-ligne--jaune"><span>aux pieds</span></span></h1>
+  </div>
+  <div class="oa-cote">
+    <p class="oa-intro">Un studio de 27 m² avec terrasse, face à la Grande Plage. La piscine de juin à septembre, la sortie côté plage au niveau −1, et toute la ville à pied.</p>
+    <p class="oa-actions">
+      <a href="/reserver#demande" class="bouton" data-libelle="Réserver" data-action-principale data-survol="magnetique">Voir les disponibilités</a>
+      <a class="lien-fleche" href="#residence" data-sans-transition>Appuyez sur 7</a>
+    </p>
+    <p class="oa-info" data-info-cle>Dès 90 € la nuit · arrivée dès 15 h</p>
+  </div>
+  <div class="oa-bande" data-iris-centre data-effet="vagues-ouverture">
+    <figure class="media oa-media" style="--cadrage:50% 60%;--cadrage-mobile:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-tentes-mobile-640.webp 640w, /assets/images/ouverture-tentes-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-tentes-1280.webp" srcset="/assets/images/ouverture-tentes-640.webp 640w, /assets/images/ouverture-tentes-1280.webp 1280w, /assets/images/ouverture-tentes-1536.webp 1536w" sizes="100vw" alt="Tentes de plage rayées alignées sur la Grande Plage de Biarritz" width="1280" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <svg class="oa-vagues" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false" data-audit-ignorer><path class="oa-vague oa-vague--1" d="M0 120 V48 C 120 18 240 18 360 48 S 600 78 720 48 S 960 18 1080 48 S 1320 78 1440 48 S 1680 18 1800 48 S 2040 78 2160 48 V120 Z"/><path class="oa-vague oa-vague--2" d="M0 120 V70 C 120 44 240 44 360 70 S 600 96 720 70 S 960 44 1080 70 S 1320 96 1440 70 S 1680 44 1800 70 S 2040 96 2160 70 V120 Z"/></svg>
+  </div>
+</section>
+<section class="reperes fond-bleu" id="reperes" aria-labelledby="reperes-titre">
+  <h2 class="visuellement-cache" id="reperes-titre">OCEAN 7 en quatre repères</h2>
+  <ul class="reperes-liste conteneur" data-anime="cascade">
+    <li><strong class="repere-chiffre"><span data-compteur="27">27</span> m²</strong><span>Un studio, et une terrasse</span></li>
+    <li><strong class="repere-chiffre repere-etage" data-effet="afficheur-etage"><span class="afficheur-num">7</span><span class="exposant">e</span></strong><span>Étage, avec ascenseur</span></li>
+    <li><strong class="repere-chiffre">3</strong><span>Adultes, et 1 bébé</span></li>
+    <li><strong class="repere-chiffre repere-heure">15 h</strong><span>Arrivée dès 15 h, départ avant 11 h</span></li>
+  </ul>
+</section>
+<section class="moment fond-bleu" id="residence" data-moment data-entete-cache aria-labelledby="moment-titre">
+  <div class="moment-tete">
+    <p class="surtitre">Du lit à la vague</p>
+    <h2 id="moment-titre" class="moment-titre">Appuyez sur 7</h2>
+    <p class="moment-texte masque-ecran-bas">Quatre arrêts dans la résidence Victoria Surf : choisissez un niveau.</p>
+  </div>
+  <div class="moment-dessin" data-effet="coupe-ascenseur"><svg class="coupe" viewBox="0 0 640 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="coupe-titre" focusable="false">
+<title id="coupe-titre">Coupe illustrée de la résidence Victoria Surf : le studio au 7e étage, le hall, la piscine et la sortie côté plage.</title>
+<rect width="640" height="1000" class="c-ciel"/>
+<g class="c-nuages" data-boucle-nuages><path d="M40 300c10-22 44-24 54-6 16-10 40 0 38 18H36c-6 0-4-10 4-12z"/><path d="M520 210c10-18 38-20 46-5 14-8 34 0 32 15H516c-5 0-3-8 4-10z"/></g>
+<circle cx="118" cy="168" r="54" class="c-soleil"/>
+<path d="M360 790 L452 662 L478 676 L520 616 L640 724 L640 800 Z" class="c-rhune"/>
+<g class="c-ville">
+  <rect x="488" y="742" width="58" height="72"/><path d="M482 744 L517 716 L552 744 Z" class="c-toit"/>
+  <rect x="556" y="760" width="70" height="56"/><path d="M550 762 L591 732 L632 762 Z" class="c-toit"/>
+  <rect x="604" y="720" width="40" height="96"/>
+</g>
+<rect x="480" y="810" width="160" height="70" class="c-avenue"/>
+<path d="M0 866 L236 872 L236 900 L0 912 Z" class="c-sable"/>
+<path d="M0 908 C 80 896 160 904 240 898 L640 896 L640 1000 L0 1000 Z" class="c-mer"/>
+<g class="c-vagues" data-boucle-vagues>
+  <path d="M-40 930 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" />
+  <path d="M-60 962 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" />
+</g>
+<g class="c-vague-plage"><path d="M0 914 C 60 900 120 906 200 902 L236 900 L236 916 L0 928 Z" class="c-ecume"/></g>
+<rect x="120" y="790" width="112" height="86" class="c-podium"/>
+<g class="c-piscine">
+  <rect x="130" y="776" width="92" height="16" rx="3" class="c-eau"/>
+  <g class="c-ronds"><ellipse cx="160" cy="784" rx="6" ry="2.5"/><ellipse cx="196" cy="784" rx="6" ry="2.5"/></g>
+</g>
+<g class="c-parasol"><line x1="138" y1="776" x2="138" y2="736" class="c-mat"/><path d="M114 744 Q138 722 162 744 Z" class="c-toile"/><path d="M130 744 Q138 726 146 744 Z" class="c-toile-raie"/></g>
+<rect x="222" y="138" width="266" height="16" rx="3" class="c-toiture"/>
+<rect x="230" y="152" width="250" height="723" class="c-facade"/>
+<rect x="300" y="152" width="48" height="723" class="c-gaine"/>
+<g class="etage"><line x1="230" y1="225" x2="480" y2="225" class="c-plancher"/><rect x="244" y="174" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="206" width="22" height="5" class="c-garde"/><rect x="362" y="174" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="174" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage"><line x1="230" y1="290" x2="480" y2="290" class="c-plancher"/><rect x="244" y="239" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="271" width="22" height="5" class="c-garde"/><rect x="362" y="239" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="239" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage etage--studio"><line x1="230" y1="355" x2="480" y2="355" class="c-plancher"/><rect x="244" y="304" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="336" width="22" height="5" class="c-garde"/><rect x="362" y="302" width="50" height="42" rx="3" class="c-lumiere studio-fenetre"/><rect x="420" y="302" width="46" height="42" rx="3" class="c-lumiere studio-fenetre"/></g><g class="etage"><line x1="230" y1="420" x2="480" y2="420" class="c-plancher"/><rect x="244" y="369" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="401" width="22" height="5" class="c-garde"/><rect x="362" y="369" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="369" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage"><line x1="230" y1="485" x2="480" y2="485" class="c-plancher"/><rect x="244" y="434" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="466" width="22" height="5" class="c-garde"/><rect x="362" y="434" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="434" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage"><line x1="230" y1="550" x2="480" y2="550" class="c-plancher"/><rect x="244" y="499" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="531" width="22" height="5" class="c-garde"/><rect x="362" y="499" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="499" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage"><line x1="230" y1="615" x2="480" y2="615" class="c-plancher"/><rect x="244" y="564" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="596" width="22" height="5" class="c-garde"/><rect x="362" y="564" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="564" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage"><line x1="230" y1="680" x2="480" y2="680" class="c-plancher"/><rect x="244" y="629" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="661" width="22" height="5" class="c-garde"/><rect x="362" y="629" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="629" width="44" height="38" rx="3" class="c-vitre"/></g><g class="etage"><line x1="230" y1="745" x2="480" y2="745" class="c-plancher"/><rect x="244" y="694" width="42" height="38" rx="3" class="c-vitre"/><rect x="212" y="726" width="22" height="5" class="c-garde"/><rect x="362" y="694" width="44" height="38" rx="3" class="c-vitre"/><rect x="418" y="694" width="44" height="38" rx="3" class="c-vitre"/></g>
+<g class="c-terrasse">
+  <rect x="480" y="342" width="62" height="6" class="c-garde"/>
+  <rect x="482" y="296" width="12" height="46" class="c-mur-vegetal"/>
+  <g class="c-plante"><path d="M494 308 q14 -10 22 4 q-12 2 -22 -4z"/><path d="M494 322 q12 -12 22 2 q-12 4 -22 -2z"/></g>
+  <rect x="514" y="326" width="16" height="4" rx="2" class="c-table"/>
+</g>
+<line x1="230" y1="810" x2="480" y2="810" class="c-plancher"/>
+<line x1="230" y1="745" x2="480" y2="745" class="c-plancher"/>
+<rect x="244" y="757" width="42" height="40" rx="3" class="c-vitre"/>
+<g class="c-hall"><rect x="404" y="755" width="60" height="55" class="c-hall-fond"/><rect x="404" y="755" width="30" height="55" class="c-porte c-porte-g"/><rect x="434" y="755" width="30" height="55" class="c-porte c-porte-d"/></g>
+<rect x="476" y="741" width="70" height="10" rx="2" class="c-porche"/>
+<rect x="356" y="759" width="38" height="36" rx="3" class="c-vitre"/>
+<g class="c-sortie-plage"><rect x="232" y="818" width="40" height="57" class="c-hall-fond"/><rect x="232" y="818" width="40" height="57" class="c-porte c-porte-plage"/></g>
+<rect x="362" y="824" width="44" height="36" rx="3" class="c-vitre"/>
+<g class="c-cabine-g"><rect x="303" y="299" width="42" height="50" rx="4" class="c-cabine"/><rect x="311" y="307" width="26" height="18" rx="2" class="c-cabine-hublot"/></g>
+<rect x="226" y="291" width="258" height="63" rx="8" class="c-repere"/>
+</svg></div>
+  <div class="asc">
+    <div class="asc-afficheur" aria-hidden="true"><span class="asc-fleche" data-asc-fleche></span><span class="asc-chiffre" data-asc-chiffre>7</span></div>
+    <div class="asc-boutons" role="group" aria-label="Choisir un niveau de la résidence">
+      <button type="button" class="asc-bouton" data-niveau="studio" data-etage="7" aria-pressed="true" aria-controls="niveau-studio"><span class="asc-touche" aria-hidden="true">7</span><span class="asc-nom">Studio</span></button><button type="button" class="asc-bouton" data-niveau="hall" data-etage="0" aria-pressed="false" aria-controls="niveau-hall"><span class="asc-touche" aria-hidden="true">0</span><span class="asc-nom">Hall</span></button><button type="button" class="asc-bouton" data-niveau="piscine" data-etage="0" aria-pressed="false" aria-controls="niveau-piscine"><span class="asc-touche" aria-hidden="true">P</span><span class="asc-nom">Piscine</span></button><button type="button" class="asc-bouton" data-niveau="plage" data-etage="-1" aria-pressed="false" aria-controls="niveau-plage"><span class="asc-touche" aria-hidden="true">−1</span><span class="asc-nom">Plage</span></button>
+    </div>
+  </div>
+  <div class="niveaux" aria-live="polite">
+    <article class="niveau-carte est-active" id="niveau-studio" data-carte="studio">
+      <figure class="media niveau-media" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/studio-salon-mobile-640.webp 640w" sizes="(max-width: 760px) 30vw, 28vw">
+    <img src="/assets/images/studio-salon-1280.webp" srcset="/assets/images/studio-salon-640.webp 640w, /assets/images/studio-salon-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 28vw" alt="La pièce à vivre du studio, lit Queen size et fenêtre lumineuse" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="niveau-texte">
+        <p class="niveau-surtitre">7e étage</p>
+        <h3 class="niveau-titre">Le studio</h3>
+        <ul class="niveau-faits"><li>27 m² et une terrasse plein est</li><li>Vue à 180° sur la ville, jusqu&#39;à la Rhune</li><li class="masque-ecran-bas">Lit Queen size 160 × 200 et canapé convertible</li><li class="masque-ecran-bas">Jusqu&#39;à 3 adultes et 1 bébé</li></ul>
+        <a href="/appartement" class="lien-fleche" data-libelle="L&#39;appartement">Voir l&#39;appartement</a>
+      </div>
+    </article><article class="niveau-carte" id="niveau-hall" data-carte="hall">
+      <figure class="media niveau-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/hall-1168.webp" srcset="/assets/images/hall-480.webp 480w, /assets/images/hall-640.webp 640w, /assets/images/hall-1168.webp 1168w" sizes="(max-width: 760px) 30vw, 28vw" alt="Le hall d&#39;entrée principal de la résidence Victoria Surf" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="niveau-texte">
+        <p class="niveau-surtitre">Rez-de-chaussée</p>
+        <h3 class="niveau-titre">Le hall</h3>
+        <ul class="niveau-faits"><li>Arrivée autonome dès 15 h, à l&#39;heure de votre choix</li><li>Codes envoyés par WhatsApp dans les 24 h avant</li><li class="masque-ecran-bas">Entrée par code de 19 h à 8 h, dimanches et fériés</li><li class="masque-ecran-bas">Viennoiseries à commander la veille, livrées au hall</li></ul>
+        <a href="/reserver#faq" class="lien-fleche" data-libelle="Réserver">Arrivée, codes, horaires</a>
+      </div>
+    </article><article class="niveau-carte" id="niveau-piscine" data-carte="piscine">
+      <figure class="media niveau-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/piscine-1168.webp" srcset="/assets/images/piscine-480.webp 480w, /assets/images/piscine-640.webp 640w, /assets/images/piscine-1168.webp 1168w" sizes="(max-width: 760px) 30vw, 28vw" alt="La piscine extérieure de la résidence, le Palais au fond" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="niveau-texte">
+        <p class="niveau-surtitre">Résidence Victoria Surf</p>
+        <h3 class="niveau-titre">La piscine</h3>
+        <ul class="niveau-faits"><li>Piscine extérieure, privée et sécurisée</li><li>Ouverte de juin à septembre</li><li class="masque-ecran-bas">Le même code que l&#39;entrée de la résidence</li></ul>
+        <a href="/appartement#residence" class="lien-fleche" data-libelle="L&#39;appartement">La résidence en photos</a>
+      </div>
+    </article><article class="niveau-carte" id="niveau-plage" data-carte="plage">
+      <figure class="media niveau-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/surfeur-1168.webp" srcset="/assets/images/surfeur-480.webp 480w, /assets/images/surfeur-640.webp 640w, /assets/images/surfeur-1168.webp 1168w" sizes="(max-width: 760px) 30vw, 28vw" alt="Un surfeur au bord de l&#39;eau sur la Grande Plage" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="niveau-texte">
+        <p class="niveau-surtitre">Niveau −1</p>
+        <h3 class="niveau-titre">La Grande Plage</h3>
+        <ul class="niveau-faits"><li>Sortie côté plage, au pied de la résidence</li><li>Surf et baignade sur la Grande Plage</li><li class="masque-ecran-bas">Parasol, tapis et jeux de plage dans le placard du studio</li></ul>
+        <a href="/reserver#demande" class="lien-fleche" data-libelle="Réserver">Voir les disponibilités</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="studio conteneur" id="studio" aria-labelledby="studio-titre">
+  <figure class="media studio-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/studio-salon-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/studio-salon-1280.webp" srcset="/assets/images/studio-salon-640.webp 640w, /assets/images/studio-salon-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 55vw" alt="La pièce à vivre du studio : lit Queen size, papier peint feuillage, télévision et fenêtre lumineuse" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="studio-texte">
+    <p class="surtitre" data-anime>Le studio</p>
+    <h2 id="studio-titre" data-anime="lignes">27 m², tout est là</h2>
+    <p data-anime>Un lit Queen size et sa literie d&#39;hôtel, un canapé convertible, un coin cuisine complet, une salle de bain rénovée et des toilettes à part. Les voyageurs le disent : rien ne manque.</p>
+    <p class="liste-titre">Déjà sur place</p>
+    <ul class="coches" data-effet="liste-cochee">
+      <li><svg class="coche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5 L10 18 L20 6"/></svg>WiFi jusqu&#39;à 1 Gb/s</li><li><svg class="coche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5 L10 18 L20 6"/></svg>Netflix et Prime Video</li><li><svg class="coche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5 L10 18 L20 6"/></svg>Nespresso et lave-vaisselle</li><li><svg class="coche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5 L10 18 L20 6"/></svg>Lave-linge et peignoirs</li><li><svg class="coche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12.5 L10 18 L20 6"/></svg>Parasol et tapis de plage</li>
+    </ul>
+    <div class="studio-vignettes" data-anime="cascade">
+      <figure class="media vignette" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/studio-lit-1168.webp" srcset="/assets/images/studio-lit-480.webp 480w, /assets/images/studio-lit-640.webp 640w, /assets/images/studio-lit-1168.webp 1168w" sizes="(max-width: 760px) 30vw, 14vw" alt="Lit fait au carré, serviettes roulées sur le couvre-lit à motif d&#39;éventails" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media vignette" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/studio-cuisine-1168.webp" srcset="/assets/images/studio-cuisine-480.webp 480w, /assets/images/studio-cuisine-640.webp 640w, /assets/images/studio-cuisine-1168.webp 1168w" sizes="(max-width: 760px) 30vw, 14vw" alt="Le coin cuisine : plaques à induction, micro-ondes, lave-vaisselle et étagères" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media vignette" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/studio-bain-1168.webp" srcset="/assets/images/studio-bain-480.webp 480w, /assets/images/studio-bain-640.webp 640w, /assets/images/studio-bain-1168.webp 1168w" sizes="(max-width: 760px) 30vw, 14vw" alt="Salle de bain rénovée : vasque, miroir gravé OCEAN 7 et serviettes de plage rayées" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <a href="/appartement" class="bouton bouton--contour" data-libelle="L&#39;appartement">Le studio pièce par pièce</a>
+  </div>
+</section>
+<section class="vue" id="vue" aria-labelledby="vue-titre">
+  <div class="vue-grille conteneur">
+    <figure class="media vue-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/terrasse-mobile-640.webp 640w, /assets/images/terrasse-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 45vw">
+    <img src="/assets/images/terrasse-1280.webp" srcset="/assets/images/terrasse-640.webp 640w, /assets/images/terrasse-960.webp 960w, /assets/images/terrasse-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 45vw" alt="La terrasse : table ronde et petit-déjeuner face aux toits de Biarritz" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="vue-texte">
+      <p class="surtitre" data-anime>La vue, sans détour</p>
+      <h2 id="vue-titre" data-anime="lignes">La ville en face, la mer en bas</h2>
+      <p data-anime>La terrasse regarde l&#39;est : les toits de Biarritz, la basilique, et la Rhune au loin, sur 180°. Le soleil s&#39;y lève au petit-déjeuner. La mer, elle, est au pied de la résidence : on la rejoint par la sortie côté plage.</p>
+      <div class="arc" data-effet="soleil-levant">
+        <svg class="arc-dessin" viewBox="0 0 400 210" aria-hidden="true" focusable="false"><path class="arc-trait" d="M20 200 A180 180 0 0 1 380 200"/><path class="arc-sol" d="M0 200 H400"/><path class="arc-rhune" d="M250 200 L292 160 L306 168 L330 140 L380 200 Z"/><g class="arc-toits"><rect x="40" y="176" width="26" height="24"/><rect x="70" y="168" width="22" height="32"/><rect x="96" y="182" width="30" height="18"/></g><circle class="arc-soleil" cx="20" cy="200" r="14"/></svg>
+        <p class="arc-legende"><span>Biarritz</span><span>180°</span><span>La Rhune</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="tarifs fond-sable" id="tarifs" aria-labelledby="tarifs-titre">
+  <div class="tarifs-grille conteneur">
+    <div class="tarifs-texte">
+      <p class="surtitre" data-anime>Tarifs par nuit</p>
+      <h2 id="tarifs-titre" data-anime="lignes">Dès 90 € la nuit</h2>
+      <p data-anime>Le prix dépend de la saison et du nombre de voyageurs, taxe de séjour comprise. Le tarif exact s&#39;affiche dès que vous choisissez vos dates.</p>
+      <p data-anime><a href="/reserver#demande" class="bouton" data-libelle="Réserver">Choisir mes dates</a></p>
+    </div>
+    <p class="tentes-legende">Par nuit, pour 1 ou 2 personnes ; en petit, le tarif à 3</p>
+    <div class="tentes" data-effet="tentes-tarifs" data-visuel>
+      <div class="tente-col" style="--h:45;--i:0">
+        <p class="tente-prix" data-prix><strong>90 €</strong><span>105 € à 3</span></p>
+        <div class="tente-barre" aria-hidden="true"></div>
+        <p class="tente-nom">Basse saison</p>
+      </div><div class="tente-col" style="--h:63;--i:1">
+        <p class="tente-prix" data-prix><strong>125 €</strong><span>138 € à 3</span></p>
+        <div class="tente-barre" aria-hidden="true"></div>
+        <p class="tente-nom">Moyenne saison</p>
+      </div><div class="tente-col" style="--h:71;--i:2">
+        <p class="tente-prix" data-prix><strong>140 €</strong><span>158 € à 3</span></p>
+        <div class="tente-barre" aria-hidden="true"></div>
+        <p class="tente-nom">Vacances</p>
+      </div><div class="tente-col" style="--h:81;--i:3">
+        <p class="tente-prix" data-prix><strong>160 €</strong><span>178 € à 3</span></p>
+        <div class="tente-barre" aria-hidden="true"></div>
+        <p class="tente-nom">Haute saison</p>
+      </div><div class="tente-col" style="--h:91;--i:4">
+        <p class="tente-prix" data-prix><strong>180 €</strong><span>198 € à 3</span></p>
+        <div class="tente-barre" aria-hidden="true"></div>
+        <p class="tente-nom">Très haute saison</p>
+      </div>
+    </div>
+    <p class="tarifs-note">Tableau des tarifs d&#39;OCEAN 7 ; dates des saisons données à la réservation.</p>
+  </div>
+</section>
+<section class="avis-accueil conteneur" id="avis" aria-labelledby="avis-titre">
+  <div class="avis-tete">
+    <p class="surtitre" data-anime>Ils y ont dormi</p>
+    <h2 id="avis-titre" data-anime="lignes">28 avis, presque tous à 10</h2>
+    <p data-anime>Venus d&#39;Irlande, du Brésil, d&#39;Australie ou de Norvège, ils retiennent l&#39;emplacement, la propreté et des hôtes aux petits soins. Quelques-uns regrettent de ne pas voir la mer : on vous le dit aussi.</p>
+    <a href="/hotes-avis#avis" class="lien-fleche" data-libelle="Hôtes &amp; avis">Lire les 28 avis</a>
+  </div>
+  <ul class="avis-cartes" data-effet="tampons-notes">
+    <li class="avis-carte" style="--i:0">
+      <p class="avis-note"><span class="tampon">5/5</span></p>
+      <p class="avis-resume"><span class="visuellement-cache">En bref : </span>Au bord de la plage, bien équipé, propre, plein de petites attentions.</p>
+      <p class="avis-auteur"><strong>Audrey</strong> · Irlande · Airbnb, Juin 2026</p>
+    </li><li class="avis-carte" style="--i:1">
+      <p class="avis-note"><span class="tampon">10/10</span></p>
+      <p class="avis-resume"><span class="visuellement-cache">En bref : </span>Très propre, central, l&#39;accès à la plage, des hôtes attentionnés.</p>
+      <p class="avis-auteur"><strong>Marie-Hélène</strong> · France · Booking, Mai 2026</p>
+    </li><li class="avis-carte" style="--i:2">
+      <p class="avis-note"><span class="tampon">10/10</span></p>
+      <p class="avis-resume"><span class="visuellement-cache">En bref : </span>Emplacement parfait ; sa chienne et son bébé ont été accueillis comme il faut.</p>
+      <p class="avis-auteur"><strong>Julio</strong> · Espagne · Booking, Janvier 2026</p>
+    </li><li class="avis-carte" style="--i:3">
+      <p class="avis-note"><span class="tampon">10/10</span></p>
+      <p class="avis-resume"><span class="visuellement-cache">En bref : </span>Propre, bien équipé, une literie confortable ; elle aurait aimé voir la mer.</p>
+      <p class="avis-auteur"><strong>Alison</strong> · Angleterre · Booking, Octobre 2025</p>
+    </li><li class="avis-carte" style="--i:4">
+      <p class="avis-note"><span class="tampon">10/10</span></p>
+      <p class="avis-resume"><span class="visuellement-cache">En bref : </span>L&#39;emplacement, les équipements, et un hôte réactif jusqu&#39;au bout.</p>
+      <p class="avis-auteur"><strong>Adam</strong> · Norvège · Tripadvisor, Octobre 2025</p>
+    </li><li class="avis-carte" style="--i:5">
+      <p class="avis-note"><span class="tampon">10/10</span></p>
+      <p class="avis-resume"><span class="visuellement-cache">En bref : </span>Bien équipé, tout près de la Grande Plage, son chien accepté sans frais.</p>
+      <p class="avis-auteur"><strong>Wadim</strong> · Pologne · Booking, Septembre 2025</p>
+    </li>
+  </ul>
+</section>
+<section class="apied fond-bleu" id="a-pied" aria-labelledby="apied-titre">
+  <div class="apied-grille conteneur">
+    <div class="apied-texte">
+      <p class="surtitre" data-anime>Depuis la résidence</p>
+      <h2 id="apied-titre" data-anime="lignes">Tout Biarritz à pied</h2>
+      <p data-anime>Du sable au Rocher de la Vierge, tout tient en moins de 1,5 km.</p>
+      <figure class="media apied-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/phare-rocher-1168.webp" srcset="/assets/images/phare-rocher-480.webp 480w, /assets/images/phare-rocher-640.webp 640w, /assets/images/phare-rocher-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Le phare de Biarritz au-dessus des rochers et de la plage" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <a href="/biarritz-acces" class="bouton bouton--clair" data-libelle="Biarritz &amp; accès">Venir, se garer, se déplacer</a>
+    </div>
+    <ol class="distances" data-effet="barres-apied">
+      <li style="--d:2"><span class="distance-lieu">La Grande Plage</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">Accès direct</span></li><li style="--d:3"><span class="distance-lieu">Piscine municipale</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">50 m</span></li><li style="--d:7"><span class="distance-lieu">Office de tourisme</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">100 m</span></li><li style="--d:10"><span class="distance-lieu">Théâtre Le Petit Bijou</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">150 m</span></li><li style="--d:13"><span class="distance-lieu">Église orthodoxe Saint-Alexandre</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">200 m</span></li><li style="--d:17"><span class="distance-lieu">Casino Barrière</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">250 m</span></li><li style="--d:40"><span class="distance-lieu">Gare du Midi</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">600 m</span></li><li style="--d:47"><span class="distance-lieu">Église Sainte-Eugénie</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">700 m</span></li><li style="--d:73"><span class="distance-lieu">Aquarium</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">1,1 km</span></li><li style="--d:80"><span class="distance-lieu">Phare de Biarritz</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">1,2 km</span></li><li style="--d:87"><span class="distance-lieu">Golf de Biarritz</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">1,3 km</span></li><li style="--d:93"><span class="distance-lieu">Rocher de la Vierge</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">1,4 km</span></li><li style="--d:100"><span class="distance-lieu">Côte des Basques</span><span class="distance-barre" aria-hidden="true"></span><span class="distance-m">1,5 km</span></li>
+    </ol>
+  </div>
+</section>
+<section class="hotes-accueil conteneur" id="hotes" aria-labelledby="hotes-titre">
+  <figure class="media hotes-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/hotes-600.webp" srcset="/assets/images/hotes-480.webp 480w, /assets/images/hotes-600.webp 600w" sizes="(max-width: 760px) 90vw, 480px" alt="Christian et Luda, les hôtes d&#39;OCEAN 7" width="600" height="400" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="hotes-texte">
+    <p class="surtitre" data-anime>Vos hôtes</p>
+    <h2 id="hotes-titre" data-anime="lignes">Christian et Luda</h2>
+    <p class="bienvenue" data-effet="bienvenue-langues" aria-hidden="true"><span class="bienvenue-mot" lang="fr">Bienvenue</span><span class="bienvenue-mot" lang="eu">Ongi etorri</span><span class="bienvenue-mot" lang="en">Welcome</span><span class="bienvenue-mot" lang="ru">Добро пожаловать</span><span class="bienvenue-mot" lang="es">Bienvenidos</span><span class="bienvenue-mot" lang="de">Willkommen</span></p>
+    <p data-anime>Christian est géographe, Luda est artiste peintre. Ils vous accueillent à la gare si vous le voulez, laissent quelques boissons de bienvenue, et restent joignables sans jamais s&#39;imposer.</p>
+    <p data-anime>Ils parlent français, anglais, russe, un peu d&#39;espagnol et d&#39;allemand.</p>
+    <a href="/hotes-avis" class="lien-fleche" data-libelle="Hôtes &amp; avis">Les hôtes et les avis</a>
+  </div>
+</section>
+<section class="fin-accueil fond-bleu" id="fin" aria-labelledby="fin-titre">
+  <svg class="vague-bord fin-vague" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 60 V30 C 120 6 240 6 360 30 S 600 54 720 30 S 960 6 1080 30 S 1320 54 1440 30 V60 Z"/></svg>
+  <div class="fin-grille conteneur">
+    <div class="fin-texte">
+      <p class="surtitre" data-anime>Arrivée autonome</p>
+      <h2 id="fin-titre" class="fin-titre" data-anime="lignes">Votre code vous attend au 7e</h2>
+      <p data-anime>Choisissez vos dates : les codes de la résidence et du studio arrivent par WhatsApp la veille de votre arrivée.</p>
+      <p class="fin-actions" data-anime>
+        <a href="/reserver#demande" class="bouton" data-libelle="Réserver">Voir les disponibilités</a>
+        <a class="bouton bouton--clair" href="tel:+33787610707">Appeler le 07 87 61 07 07</a>
+      </p>
+    </div>
+    <div class="serrure" data-effet="code-serrure" data-visuel role="img" aria-label="Serrure digitale du studio">
+      <div class="serrure-ecran" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="serrure-touches" aria-hidden="true"><span class="touche">1</span><span class="touche">2</span><span class="touche">3</span><span class="touche">4</span><span class="touche">5</span><span class="touche">6</span><span class="touche touche--7">7</span><span class="touche">8</span><span class="touche">9</span><span class="touche touche--vide"></span><span class="touche">0</span><span class="touche touche--vide"></span></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-clair.svg" alt="OCEAN 7" width="120" height="103" loading="lazy">
+      <p>21 Ter avenue Édouard VII, 64200 Biarritz</p>
+      <p>Français, English, Русский</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/appartement" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li><a href="/biarritz-acces" data-libelle="Biarritz &amp; accès">Biarritz &amp; accès</a></li><li><a href="/hotes-avis" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li><a href="/reserver" data-libelle="Réserver">Réserver</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Contact</strong></p>
+      <ul>
+        <li><a href="tel:+33787610707">07 87 61 07 07 (FR, EN)</a></li>
+        <li><a href="tel:+33787237106">07 87 23 71 06 (FR, RU)</a></li>
+        <li><a href="mailto:info@ocean7.fr">info@ocean7.fr</a></li>
+        <li><a href="https://www.instagram.com/biarritz_ocean7/" target="_blank" rel="noopener" aria-label="Instagram @biarritz_ocean7, s&#39;ouvre dans un nouvel onglet">Instagram @biarritz_ocean7</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : les réservations et formulaires sont simulés, rien n&#39;est envoyé.</p><p>Mentions légales · Politique de confidentialité : à compléter</p><p>© OCEAN 7</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33787610707">Appeler</a>
+  <a class="bouton" href="/reserver#demande" data-libelle="Réserver">Réserver</a>
+</div>
+</body>
+</html>

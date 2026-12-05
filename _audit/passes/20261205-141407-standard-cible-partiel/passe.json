@@ -1,0 +1,16 @@
+{
+ "id": "20261205-141407-standard-cible-partiel",
+ "date": "2026-12-05T14:14:55.647Z",
+ "niveau": "standard",
+ "pages": "/,/hotes-avis",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

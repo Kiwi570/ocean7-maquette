@@ -1,0 +1,186 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-tentes-1280.webp",
+      "poids": 92174,
+      "sujet": {
+        "x": 600,
+        "y": 317,
+        "l": 600,
+        "h": 309
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "appartement",
+      "langue": "fr",
+      "fichier": "assets/partage/appartement-fr.jpg",
+      "gabarit": "droite",
+      "image": "terrasse-1280.webp",
+      "poids": 93535,
+      "sujet": {
+        "x": 797,
+        "y": 284,
+        "l": 238,
+        "h": 246
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "biarritz-acces",
+      "langue": "fr",
+      "fichier": "assets/partage/biarritz-acces-fr.jpg",
+      "gabarit": "plein",
+      "image": "grande-plage-palais-1280.webp",
+      "poids": 103882,
+      "sujet": {
+        "x": 212,
+        "y": 95,
+        "l": 918,
+        "h": 265
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 308,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 308,
+          "h": 35
+        },
+        {
+          "x": 1062,
+          "y": 518,
+          "l": 74,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "hotes-avis",
+      "langue": "fr",
+      "fichier": "assets/partage/hotes-avis-fr.jpg",
+      "gabarit": "droite",
+      "image": "hotes-600.webp",
+      "poids": 58648,
+      "sujet": {
+        "x": 600,
+        "y": 104,
+        "l": 600,
+        "h": 526
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "reserver",
+      "langue": "fr",
+      "fichier": "assets/partage/reserver-fr.jpg",
+      "gabarit": "droite",
+      "image": "coucher-grande-plage-1280.webp",
+      "poids": 64514,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

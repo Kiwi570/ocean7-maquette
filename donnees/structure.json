@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "name": "OCEAN 7",
+  "url": "https://ocean7-maquette.vercel.app/",
+  "telephone": "+33787610707",
+  "email": "info@ocean7.fr",
+  "description": { "fr": "Studio-appartement de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf, face à la Grande Plage de Biarritz : piscine de juin à septembre, accès direct à la plage, jusqu'à 3 adultes et 1 bébé." },
+  "address": { "@type": "PostalAddress", "streetAddress": "21 Ter avenue Édouard VII", "postalCode": "64200", "addressLocality": "Biarritz", "addressCountry": "FR" },
+  "checkinTime": "15:00",
+  "checkoutTime": "11:00",
+  "petsAllowed": true,
+  "containsPlace": { "@type": "Accommodation", "floorSize": { "@type": "QuantitativeValue", "value": 27, "unitCode": "MTK" }, "occupancy": { "@type": "QuantitativeValue", "maxValue": 3 } },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Piscine extérieure (juin à septembre)", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Terrasse", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }
+  ]
+}

@@ -1,0 +1,2096 @@
+{
+  "logo-source": {
+    "nom": "logo-source",
+    "source": "recu/site/ocean7-recu/logo.jpg",
+    "role": "logo",
+    "alt": "OCEAN 7",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "65901715da9841e2",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-source-240.webp",
+      "logo-source-480.webp"
+    ],
+    "poids": {
+      "logo-source-240.webp": 5988,
+      "logo-source-480.webp": 12542
+    },
+    "media": "c.media({ nom: 'logo-source', alt: \"OCEAN 7\", sizes: '240px' })"
+  },
+  "ouverture-tentes": {
+    "nom": "ouverture-tentes",
+    "source": "recu/site/ocean7-recu/quelques-avis-autres-avis-3.png",
+    "role": "ouverture",
+    "alt": "Tentes de plage rayées alignées sur la Grande Plage de Biarritz, le phare au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "40b08b6e8fe3b0a3",
+    "ratio": "2:1",
+    "largeurs": [
+      640,
+      1280,
+      1536
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 72%"
+    },
+    "cadrage": "47% 63%",
+    "sujet": {
+      "x": 11.9,
+      "y": 50.3,
+      "l": 56.1,
+      "h": 49.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 256,
+      "width": 1536,
+      "height": 768,
+      "source": [
+        1536,
+        1024
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-tentes-640.webp",
+      "ouverture-tentes-1280.webp",
+      "ouverture-tentes-1536.webp",
+      "ouverture-tentes-mobile-640.webp",
+      "ouverture-tentes-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-tentes-640.webp": 50420,
+      "ouverture-tentes-1280.webp": 147770,
+      "ouverture-tentes-1536.webp": 191862,
+      "ouverture-tentes-mobile-640.webp": 72512,
+      "ouverture-tentes-mobile-1080.webp": 131604
+    },
+    "media": "c.media({ nom: 'ouverture-tentes', alt: \"Tentes de plage rayées alignées sur la Grande Plage de Biarritz, le phare au loin\", cadrage: '47% 63%', cadrageMobile: '50% 72%', sizes: '100vw', priorite: true })"
+  },
+  "studio-salon": {
+    "nom": "studio-salon",
+    "source": "recu/site/ocean7-recu/salon-chambre-lit-queen.png",
+    "role": "section-fond",
+    "alt": "La pièce à vivre du studio : lit Queen size, papier peint feuillage, télévision et fenêtre lumineuse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "71b4805c7421e619",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "57% 44%",
+    "sujet": {
+      "x": 29,
+      "y": 23.5,
+      "l": 54.4,
+      "h": 39.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 32,
+      "top": 0,
+      "width": 1152,
+      "height": 864,
+      "source": [
+        1184,
+        864
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "sans 1920 px (source de 1152 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans",
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "studio-salon-640.webp",
+      "studio-salon-1280.webp",
+      "studio-salon-mobile-640.webp"
+    ],
+    "poids": {
+      "studio-salon-640.webp": 54302,
+      "studio-salon-1280.webp": 170688,
+      "studio-salon-mobile-640.webp": 87372
+    },
+    "media": "c.media({ nom: 'studio-salon', alt: \"La pièce à vivre du studio : lit Queen size, papier peint feuillage, télévision et fenêtre lumineuse\", cadrage: '57% 44%', cadrageMobile: '50% 44%', sizes: '100vw' })"
+  },
+  "studio-lit": {
+    "nom": "studio-lit",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-20.jpg",
+    "role": "carte-service",
+    "alt": "Lit fait au carré, serviettes roulées sur le couvre-lit à motif d'éventails",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ef0e88f79fcd0507",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 12.5,
+      "l": 90.9,
+      "h": 87.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-lit-480.webp",
+      "studio-lit-640.webp",
+      "studio-lit-1168.webp"
+    ],
+    "poids": {
+      "studio-lit-480.webp": 41312,
+      "studio-lit-640.webp": 70514,
+      "studio-lit-1168.webp": 202902
+    },
+    "media": "c.media({ nom: 'studio-lit', alt: \"Lit fait au carré, serviettes roulées sur le couvre-lit à motif d'éventails\", cadrage: '49% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "studio-cuisine": {
+    "nom": "studio-cuisine",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-19.jpg",
+    "role": "carte-service",
+    "alt": "Le coin cuisine : plaques à induction, micro-ondes, lave-vaisselle et étagères",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4059bffee19f90fe",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 49%",
+    "sujet": {
+      "x": 19.1,
+      "y": 27.9,
+      "l": 69.1,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-cuisine-480.webp",
+      "studio-cuisine-640.webp",
+      "studio-cuisine-1168.webp"
+    ],
+    "poids": {
+      "studio-cuisine-480.webp": 19902,
+      "studio-cuisine-640.webp": 30618,
+      "studio-cuisine-1168.webp": 74800
+    },
+    "media": "c.media({ nom: 'studio-cuisine', alt: \"Le coin cuisine : plaques à induction, micro-ondes, lave-vaisselle et étagères\", cadrage: '52% 49%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "studio-bain": {
+    "nom": "studio-bain",
+    "source": "recu/site/ocean7-recu/ocean-7-salle-bain.jpg",
+    "role": "carte-service",
+    "alt": "Salle de bain rénovée : vasque, miroir gravé OCEAN 7 et serviettes de plage rayées",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ffa994cc21dc4c6e",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 43%",
+    "sujet": {
+      "x": 16.2,
+      "y": 20.6,
+      "l": 63.2,
+      "h": 39.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-bain-480.webp",
+      "studio-bain-640.webp",
+      "studio-bain-1168.webp"
+    ],
+    "poids": {
+      "studio-bain-480.webp": 20568,
+      "studio-bain-640.webp": 30436,
+      "studio-bain-1168.webp": 66598
+    },
+    "media": "c.media({ nom: 'studio-bain', alt: \"Salle de bain rénovée : vasque, miroir gravé OCEAN 7 et serviettes de plage rayées\", cadrage: '48% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "terrasse": {
+    "nom": "terrasse",
+    "source": "recu/site/ocean7-recu/petite-terrasse-orientee-est.jpg",
+    "role": "section-fond",
+    "alt": "La terrasse : mur végétal, table ronde et petit-déjeuner face aux toits de Biarritz",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f875ec3a95c790b2",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 64%"
+    },
+    "cadrage": "56% 64%",
+    "sujet": {
+      "x": 36.1,
+      "y": 45.1,
+      "l": 37.8,
+      "h": 39
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 7,
+      "top": 0,
+      "width": 1444,
+      "height": 1444,
+      "source": [
+        1451,
+        1444
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "terrasse-640.webp",
+      "terrasse-960.webp",
+      "terrasse-1280.webp",
+      "terrasse-mobile-640.webp",
+      "terrasse-mobile-1080.webp"
+    ],
+    "poids": {
+      "terrasse-640.webp": 86988,
+      "terrasse-960.webp": 171508,
+      "terrasse-1280.webp": 261672,
+      "terrasse-mobile-640.webp": 129380,
+      "terrasse-mobile-1080.webp": 242700
+    },
+    "media": "c.media({ nom: 'terrasse', alt: \"La terrasse : mur végétal, table ronde et petit-déjeuner face aux toits de Biarritz\", cadrage: '56% 64%', cadrageMobile: '50% 64%', sizes: '100vw' })"
+  },
+  "petit-dejeuner": {
+    "nom": "petit-dejeuner",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-22.jpg",
+    "role": "galerie",
+    "alt": "Croissants, jus d'orange et café sur la table de la terrasse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "99064f9ebf50f31f",
+    "ratio": "9:16",
+    "largeurs": [
+      480,
+      720,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "60% 60%",
+    "sujet": {
+      "x": 43.4,
+      "y": 36.3,
+      "l": 38.1,
+      "h": 54.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1125,
+      "height": 2000,
+      "source": [
+        1125,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "petit-dejeuner-480.webp",
+      "petit-dejeuner-720.webp",
+      "petit-dejeuner-1080.webp"
+    ],
+    "poids": {
+      "petit-dejeuner-480.webp": 84642,
+      "petit-dejeuner-720.webp": 148056,
+      "petit-dejeuner-1080.webp": 238870
+    },
+    "media": "c.media({ nom: 'petit-dejeuner', alt: \"Croissants, jus d'orange et café sur la table de la terrasse\", cadrage: '60% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "vue-toits": {
+    "nom": "vue-toits",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-30.jpg",
+    "role": "galerie",
+    "alt": "Vue plongeante depuis le 7e étage sur les toits et les façades de Biarritz",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0dedc4911da47ff9",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      720,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "61% 55%",
+    "sujet": {
+      "x": 49.3,
+      "y": 27.8,
+      "l": 47.7,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 36,
+      "width": 1256,
+      "height": 1675,
+      "source": [
+        1256,
+        1711
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vue-toits-480.webp",
+      "vue-toits-720.webp",
+      "vue-toits-1080.webp"
+    ],
+    "poids": {
+      "vue-toits-480.webp": 52814,
+      "vue-toits-720.webp": 97206,
+      "vue-toits-1080.webp": 173980
+    },
+    "media": "c.media({ nom: 'vue-toits', alt: \"Vue plongeante depuis le 7e étage sur les toits et les façades de Biarritz\", cadrage: '61% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "grande-plage-palais": {
+    "nom": "grande-plage-palais",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-37.jpg",
+    "role": "section-fond",
+    "alt": "La Grande Plage au soleil couchant, l'Hôtel du Palais et la résidence Victoria Surf",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e95f59d1bec0e9a5",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 17.7,
+      "y": 20.8,
+      "l": 76.5,
+      "h": 39.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1876,
+      "height": 1055,
+      "source": [
+        1876,
+        1117
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grande-plage-palais-640.webp",
+      "grande-plage-palais-1280.webp",
+      "grande-plage-palais-1920.webp",
+      "grande-plage-palais-mobile-640.webp",
+      "grande-plage-palais-mobile-1080.webp"
+    ],
+    "poids": {
+      "grande-plage-palais-640.webp": 35302,
+      "grande-plage-palais-1280.webp": 107160,
+      "grande-plage-palais-1920.webp": 183060,
+      "grande-plage-palais-mobile-640.webp": 55646,
+      "grande-plage-palais-mobile-1080.webp": 105504
+    },
+    "media": "c.media({ nom: 'grande-plage-palais', alt: \"La Grande Plage au soleil couchant, l'Hôtel du Palais et la résidence Victoria Surf\", cadrage: '51% 47%', cadrageMobile: '50% 44%', sizes: '100vw' })"
+  },
+  "piscine": {
+    "nom": "piscine",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-9.jpg",
+    "role": "carte-service",
+    "alt": "La piscine extérieure de la résidence Victoria Surf, le Palais au fond",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "27fbb67ca7cbca9e",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "62% 66%",
+    "sujet": {
+      "x": 20.5,
+      "y": 58,
+      "l": 71.4,
+      "h": 33.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "piscine-480.webp",
+      "piscine-640.webp",
+      "piscine-1168.webp"
+    ],
+    "poids": {
+      "piscine-480.webp": 25296,
+      "piscine-640.webp": 40454,
+      "piscine-1168.webp": 102984
+    },
+    "media": "c.media({ nom: 'piscine', alt: \"La piscine extérieure de la résidence Victoria Surf, le Palais au fond\", cadrage: '62% 66%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "hall": {
+    "nom": "hall",
+    "source": "recu/site/ocean7-recu/hall-entree-principale-victoria.jpg",
+    "role": "carte-service",
+    "alt": "Le hall d'entrée principal de la résidence Victoria Surf",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "95f63cb39dada01a",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 29.9,
+      "y": 23.5,
+      "l": 40.6,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 484,
+      "top": 0,
+      "width": 1232,
+      "height": 924,
+      "source": [
+        2000,
+        924
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "hall-480.webp",
+      "hall-640.webp",
+      "hall-1168.webp"
+    ],
+    "poids": {
+      "hall-480.webp": 18596,
+      "hall-640.webp": 26736,
+      "hall-1168.webp": 55270
+    },
+    "media": "c.media({ nom: 'hall', alt: \"Le hall d'entrée principal de la résidence Victoria Surf\", cadrage: '50% 39%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "surfeur": {
+    "nom": "surfeur",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-32.jpg",
+    "role": "carte-service",
+    "alt": "Un surfeur, planche bleue sous le bras, au bord de l'eau sur la Grande Plage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "926949b2ac58a767",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 25.2,
+      "y": 12.8,
+      "l": 41.1,
+      "h": 87.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 182,
+      "width": 1254,
+      "height": 941,
+      "source": [
+        1254,
+        1672
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "surfeur-480.webp",
+      "surfeur-640.webp",
+      "surfeur-1168.webp"
+    ],
+    "poids": {
+      "surfeur-480.webp": 10832,
+      "surfeur-640.webp": 15872,
+      "surfeur-1168.webp": 35608
+    },
+    "media": "c.media({ nom: 'surfeur', alt: \"Un surfeur, planche bleue sous le bras, au bord de l'eau sur la Grande Plage\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "coucher-grande-plage": {
+    "nom": "coucher-grande-plage",
+    "source": "recu/derive/coucher-sans-credit.jpg",
+    "role": "section-fond",
+    "alt": "Coucher de soleil sur la Grande Plage, le sable mouillé qui reflète le ciel",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b1fa877ddc39e64a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 57%"
+    },
+    "cadrage": "62% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 9,
+      "top": 0,
+      "width": 1781,
+      "height": 1002,
+      "source": [
+        1790,
+        1002
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1781 px après recadrage)"
+    ],
+    "fichiers": [
+      "coucher-grande-plage-640.webp",
+      "coucher-grande-plage-1280.webp",
+      "coucher-grande-plage-1920.webp",
+      "coucher-grande-plage-mobile-640.webp",
+      "coucher-grande-plage-mobile-1080.webp"
+    ],
+    "poids": {
+      "coucher-grande-plage-640.webp": 28744,
+      "coucher-grande-plage-1280.webp": 89838,
+      "coucher-grande-plage-1920.webp": 158688,
+      "coucher-grande-plage-mobile-640.webp": 44032,
+      "coucher-grande-plage-mobile-1080.webp": 85698
+    },
+    "media": "c.media({ nom: 'coucher-grande-plage', alt: \"Coucher de soleil sur la Grande Plage, le sable mouillé qui reflète le ciel\", cadrage: '62% 57%', cadrageMobile: '50% 57%', sizes: '100vw' })"
+  },
+  "phare-rocher": {
+    "nom": "phare-rocher",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-7.jpg",
+    "role": "carte-service",
+    "alt": "Le phare de Biarritz au-dessus des rochers et de la plage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7e16508833438b8e",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "60% 58%",
+    "sujet": {
+      "x": 17.6,
+      "y": 32.4,
+      "l": 69.1,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.9,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "phare-rocher-480.webp",
+      "phare-rocher-640.webp",
+      "phare-rocher-1168.webp"
+    ],
+    "poids": {
+      "phare-rocher-480.webp": 22758,
+      "phare-rocher-640.webp": 39246,
+      "phare-rocher-1168.webp": 113248
+    },
+    "media": "c.media({ nom: 'phare-rocher', alt: \"Le phare de Biarritz au-dessus des rochers et de la plage\", cadrage: '60% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "palais-or": {
+    "nom": "palais-or",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-24.jpg",
+    "role": "carte-service",
+    "alt": "La façade de brique de l'Hôtel du Palais dorée par le soleil du soir",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "868393d05ec639b8",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "54% 51%",
+    "sujet": {
+      "x": 8.2,
+      "y": 15.6,
+      "l": 90.1,
+      "h": 54
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "palais-or-480.webp",
+      "palais-or-640.webp",
+      "palais-or-1168.webp"
+    ],
+    "poids": {
+      "palais-or-480.webp": 28932,
+      "palais-or-640.webp": 47878,
+      "palais-or-1168.webp": 130474
+    },
+    "media": "c.media({ nom: 'palais-or', alt: \"La façade de brique de l'Hôtel du Palais dorée par le soleil du soir\", cadrage: '54% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "eglise-orthodoxe": {
+    "nom": "eglise-orthodoxe",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-4.jpg",
+    "role": "carte-service",
+    "alt": "L'église orthodoxe Saint-Alexandre et ses coupoles, à 200 m",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d93f3dc0c233b26a",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "49% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 15.3,
+      "l": 100,
+      "h": 84.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "eglise-orthodoxe-480.webp",
+      "eglise-orthodoxe-640.webp",
+      "eglise-orthodoxe-1168.webp"
+    ],
+    "poids": {
+      "eglise-orthodoxe-480.webp": 29700,
+      "eglise-orthodoxe-640.webp": 50630,
+      "eglise-orthodoxe-1168.webp": 152932
+    },
+    "media": "c.media({ nom: 'eglise-orthodoxe', alt: \"L'église orthodoxe Saint-Alexandre et ses coupoles, à 200 m\", cadrage: '49% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "rocher-vierge": {
+    "nom": "rocher-vierge",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-10.jpg",
+    "role": "carte-service",
+    "alt": "Le Rocher de la Vierge et la côte rocheuse, la ville en arrière-plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d39dc33ccf27d8ef",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 43%",
+    "sujet": {
+      "x": 26.5,
+      "y": 26.5,
+      "l": 61.8,
+      "h": 33.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "rocher-vierge-480.webp",
+      "rocher-vierge-640.webp",
+      "rocher-vierge-1168.webp"
+    ],
+    "poids": {
+      "rocher-vierge-480.webp": 36532,
+      "rocher-vierge-640.webp": 61856,
+      "rocher-vierge-1168.webp": 188620
+    },
+    "media": "c.media({ nom: 'rocher-vierge', alt: \"Le Rocher de la Vierge et la côte rocheuse, la ville en arrière-plan\", cadrage: '57% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "montagne-basque": {
+    "nom": "montagne-basque",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-38.jpg",
+    "role": "carte-service",
+    "alt": "Crêtes vertes de la montagne basque, vues depuis l'Artzamendi",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "54bd2511e43e7229",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "14% 50%",
+    "sujet": {
+      "x": 5.9,
+      "y": 35,
+      "l": 16.2,
+      "h": 29.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 194,
+      "width": 1440,
+      "height": 1080,
+      "source": [
+        1440,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "montagne-basque-480.webp",
+      "montagne-basque-640.webp",
+      "montagne-basque-1168.webp"
+    ],
+    "poids": {
+      "montagne-basque-480.webp": 45016,
+      "montagne-basque-640.webp": 78188,
+      "montagne-basque-1168.webp": 227334
+    },
+    "media": "c.media({ nom: 'montagne-basque', alt: \"Crêtes vertes de la montagne basque, vues depuis l'Artzamendi\", cadrage: '14% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "residence": {
+    "nom": "residence",
+    "source": "recu/site/ocean7-recu/arrivee-faqs-infos.jpg",
+    "role": "section-fond",
+    "alt": "La résidence Victoria Surf vue d'en bas, balcons blancs et fleurs jaunes au premier plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5d8e2c78e21443e9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 39%"
+    },
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 8.2,
+      "y": 12.9,
+      "l": 86.4,
+      "h": 48.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 260,
+      "top": 0,
+      "width": 1641,
+      "height": 923,
+      "source": [
+        2000,
+        923
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,17 fois (source de 1641 px après recadrage)"
+    ],
+    "fichiers": [
+      "residence-640.webp",
+      "residence-1280.webp",
+      "residence-1920.webp",
+      "residence-mobile-640.webp"
+    ],
+    "poids": {
+      "residence-640.webp": 50648,
+      "residence-1280.webp": 126370,
+      "residence-1920.webp": 189488,
+      "residence-mobile-640.webp": 75034
+    },
+    "media": "c.media({ nom: 'residence', alt: \"La résidence Victoria Surf vue d'en bas, balcons blancs et fleurs jaunes au premier plan\", cadrage: '50% 39%', cadrageMobile: '50% 39%', sizes: '100vw' })"
+  },
+  "hotes": {
+    "nom": "hotes",
+    "source": "recu/site/ocean7-recu/christian-luda-hotes.jpg",
+    "role": "portrait",
+    "alt": "Christian et Luda, les hôtes d'Ocean 7, souriants au soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b2d4c144bc854035",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "49% 63%",
+    "sujet": {
+      "x": 4.3,
+      "y": 16.5,
+      "l": 88.2,
+      "h": 83.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 596,
+      "height": 397,
+      "source": [
+        606,
+        397
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "606 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "hotes-480.webp",
+      "hotes-600.webp"
+    ],
+    "poids": {
+      "hotes-480.webp": 17598,
+      "hotes-600.webp": 21834
+    },
+    "media": "c.media({ nom: 'hotes', alt: \"Christian et Luda, les hôtes d'Ocean 7, souriants au soleil\", cadrage: '49% 63%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 2' })"
+  },
+  "accueil-table": {
+    "nom": "accueil-table",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-15.jpg",
+    "role": "section-fond",
+    "alt": "La table du studio préparée pour l'arrivée, verres et boissons de bienvenue, la fenêtre sur la ville",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b7c59a64d704ad0f",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 51%"
+    },
+    "cadrage": "57% 51%",
+    "sujet": {
+      "x": 33.8,
+      "y": 28.8,
+      "l": 50,
+      "h": 41.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 11,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1344
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-table-640.webp",
+      "accueil-table-1280.webp",
+      "accueil-table-1920.webp",
+      "accueil-table-mobile-640.webp",
+      "accueil-table-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-table-640.webp": 38686,
+      "accueil-table-1280.webp": 118282,
+      "accueil-table-1920.webp": 222582,
+      "accueil-table-mobile-640.webp": 41504,
+      "accueil-table-mobile-1080.webp": 93196
+    },
+    "media": "c.media({ nom: 'accueil-table', alt: \"La table du studio préparée pour l'arrivée, verres et boissons de bienvenue, la fenêtre sur la ville\", cadrage: '57% 51%', cadrageMobile: '50% 51%', sizes: '100vw' })"
+  },
+  "placard-plage": {
+    "nom": "placard-plage",
+    "source": "recu/site/ocean7-recu/parapluie-parasol-tapis-plage.jpg",
+    "role": "vignette",
+    "alt": "Le placard de l'entrée : parapluie, parasol et tapis de plage prêts à servir",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1aa1febc83bd572f",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      720
+    ],
+    "mobile": null,
+    "cadrage": "45% 46%",
+    "sujet": {
+      "x": 18.9,
+      "y": 5.1,
+      "l": 45.7,
+      "h": 94.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 1188,
+      "height": 1584,
+      "source": [
+        1188,
+        1767
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "placard-plage-480.webp",
+      "placard-plage-720.webp"
+    ],
+    "poids": {
+      "placard-plage-480.webp": 13794,
+      "placard-plage-720.webp": 23644
+    },
+    "media": "c.media({ nom: 'placard-plage', alt: \"Le placard de l'entrée : parapluie, parasol et tapis de plage prêts à servir\", cadrage: '45% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "chambre-soir": {
+    "nom": "chambre-soir",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-40.jpg",
+    "role": "galerie",
+    "alt": "La pièce à vivre le soir, lampes de chevet allumées",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "90ed5eb0480be30c",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 26.2,
+      "y": 23.5,
+      "l": 46.6,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 100,
+      "top": 0,
+      "width": 1641,
+      "height": 923,
+      "source": [
+        2000,
+        923
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-soir-480.webp",
+      "chambre-soir-640.webp",
+      "chambre-soir-960.webp"
+    ],
+    "poids": {
+      "chambre-soir-480.webp": 31720,
+      "chambre-soir-640.webp": 55780,
+      "chambre-soir-960.webp": 111466
+    },
+    "media": "c.media({ nom: 'chambre-soir', alt: \"La pièce à vivre le soir, lampes de chevet allumées\", cadrage: '50% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "coin-lecture": {
+    "nom": "coin-lecture",
+    "source": "recu/site/ocean7-recu/ocean-7-coin-lecture.jpg",
+    "role": "galerie",
+    "alt": "Le canapé convertible, coin lecture et couchage d'appoint",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "77b54a5577aef0e5",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      720,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "62% 60%",
+    "sujet": {
+      "x": 49.6,
+      "y": 51.1,
+      "l": 50.4,
+      "h": 34.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "coin-lecture-480.webp",
+      "coin-lecture-720.webp",
+      "coin-lecture-1080.webp"
+    ],
+    "poids": {
+      "coin-lecture-480.webp": 26242,
+      "coin-lecture-720.webp": 44952,
+      "coin-lecture-1080.webp": 76066
+    },
+    "media": "c.media({ nom: 'coin-lecture', alt: \"Le canapé convertible, coin lecture et couchage d'appoint\", cadrage: '62% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "coin-repas": {
+    "nom": "coin-repas",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-3.jpg",
+    "role": "galerie",
+    "alt": "Le coin repas : table pliante en verre, chaises blanches et étagères",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "82c9d194f7ccc616",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "78% 42%",
+    "sujet": {
+      "x": 75,
+      "y": 13.7,
+      "l": 12.4,
+      "h": 48
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "coin-repas-480.webp",
+      "coin-repas-640.webp",
+      "coin-repas-960.webp"
+    ],
+    "poids": {
+      "coin-repas-480.webp": 17554,
+      "coin-repas-640.webp": 28366,
+      "coin-repas-960.webp": 59768
+    },
+    "media": "c.media({ nom: 'coin-repas', alt: \"Le coin repas : table pliante en verre, chaises blanches et étagères\", cadrage: '78% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grande-plage-colline": {
+    "nom": "grande-plage-colline",
+    "source": "recu/site/ocean7-recu/grande-plage-biarritz-pied.jpg",
+    "role": "galerie",
+    "alt": "La Grande Plage vue depuis le sentier du littoral, le phare au loin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f760c5cb1a92d951",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "59% 37%",
+    "sujet": {
+      "x": 38.2,
+      "y": 22.1,
+      "l": 47.1,
+      "h": 32.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1672,
+      "height": 1254,
+      "source": [
+        1672,
+        1254
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grande-plage-colline-480.webp",
+      "grande-plage-colline-640.webp",
+      "grande-plage-colline-960.webp"
+    ],
+    "poids": {
+      "grande-plage-colline-480.webp": 42382,
+      "grande-plage-colline-640.webp": 72892,
+      "grande-plage-colline-960.webp": 159276
+    },
+    "media": "c.media({ nom: 'grande-plage-colline', alt: \"La Grande Plage vue depuis le sentier du littoral, le phare au loin\", cadrage: '59% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "rocher-mer": {
+    "nom": "rocher-mer",
+    "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-33.jpg",
+    "role": "galerie",
+    "alt": "Rochers et eau turquoise au pied du Rocher de la Vierge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4a90136b8c13be94",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "86% 15%",
+    "sujet": {
+      "x": 79.4,
+      "y": 2.9,
+      "l": 14.7,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1672,
+      "height": 1254,
+      "source": [
+        1672,
+        1254
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "rocher-mer-480.webp",
+      "rocher-mer-640.webp",
+      "rocher-mer-960.webp"
+    ],
+    "poids": {
+      "rocher-mer-480.webp": 31728,
+      "rocher-mer-640.webp": 53616,
+      "rocher-mer-960.webp": 112264
+    },
+    "media": "c.media({ nom: 'rocher-mer', alt: \"Rochers et eau turquoise au pied du Rocher de la Vierge\", cadrage: '86% 15%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "phare-vague": {
+    "nom": "phare-vague",
+    "source": "recu/site/ocean7-recu/galerie.jpg",
+    "role": "galerie",
+    "alt": "Une vague se brise au pied du phare de Biarritz",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8c876c3abd927dd1",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 9.2,
+      "y": 13.2,
+      "l": 68.9,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 122,
+      "top": 0,
+      "width": 1877,
+      "height": 1056,
+      "source": [
+        2000,
+        1056
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "phare-vague-480.webp",
+      "phare-vague-640.webp",
+      "phare-vague-960.webp"
+    ],
+    "poids": {
+      "phare-vague-480.webp": 19852,
+      "phare-vague-640.webp": 34096,
+      "phare-vague-960.webp": 63804
+    },
+    "media": "c.media({ nom: 'phare-vague', alt: \"Une vague se brise au pied du phare de Biarritz\", cadrage: '50% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  }
+}

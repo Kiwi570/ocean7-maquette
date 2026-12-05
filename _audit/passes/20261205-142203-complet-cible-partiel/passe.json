@@ -1,0 +1,16 @@
+{
+ "id": "20261205-142203-complet-cible-partiel",
+ "date": "2026-12-05T14:25:10.876Z",
+ "niveau": "complet",
+ "pages": "/,/appartement,/hotes-avis",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 10,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réserver et contact · OCEAN 7</title>
+<meta name="description" content="Tarifs par saison, demande de séjour, conditions d&#39;annulation, arrivée et questions pratiques. Téléphone : 07 87 61 07 07.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ocean7-maquette.vercel.app/reserver">
+<style>:root{--fond:#F7F8F6;--texte:#0F2A3D;--voile-fond:#0F3550;--ouverture-fond:#0F3550;--menu-fond:#0F3550}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bsd-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F7F8F6">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OCEAN 7">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réserver et contact · OCEAN 7">
+<meta property="og:description" content="Tarifs par saison, demande de séjour, conditions d&#39;annulation, arrivée et questions pratiques. Téléphone : 07 87 61 07 07.">
+<meta property="og:url" content="https://ocean7-maquette.vercel.app/reserver">
+<meta property="og:image" content="https://ocean7-maquette.vercel.app/assets/partage/reserver-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coucher de soleil sur la Grande Plage de Biarritz">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VacationRental","name":"OCEAN 7","url":"https://ocean7-maquette.vercel.app/","telephone":"+33787610707","email":"info@ocean7.fr","description":"Studio-appartement de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf, face à la Grande Plage de Biarritz : piscine de juin à septembre, accès direct à la plage, jusqu'à 3 adultes et 1 bébé.","address":{"@type":"PostalAddress","streetAddress":"21 Ter avenue Édouard VII","postalCode":"64200","addressLocality":"Biarritz","addressCountry":"FR"},"checkinTime":"15:00","checkoutTime":"11:00","petsAllowed":true,"containsPlace":{"@type":"Accommodation","floorSize":{"@type":"QuantitativeValue","value":27,"unitCode":"MTK"},"occupancy":{"@type":"QuantitativeValue","maxValue":3}},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine extérieure (juin à septembre)","value":true},{"@type":"LocationFeatureSpecification","name":"Terrasse","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi","value":true}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="83"><span data-voile-libelle>Réserver</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="150" height="130" data-ouverture-objet>
+  <p class="ouverture-nom" aria-hidden="true"><span class="intro-fleche">▲</span><span class="intro-etage">0</span></p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Biarritz · 7e étage</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="OCEAN 7" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="58" height="50"><span class="visuellement-cache">OCEAN 7</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/appartement" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li><a href="/biarritz-acces" data-libelle="Biarritz &amp; accès">Biarritz &amp; accès</a></li><li><a href="/hotes-avis" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li><a href="/reserver" data-libelle="Réserver" aria-current="page">Réserver</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/reserver#demande" data-libelle="Réserver">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/appartement" class="menu-lien" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li style="--i:2"><a href="/biarritz-acces" class="menu-lien" data-libelle="Biarritz &amp; accès">Biarritz &amp; accès</a></li><li style="--i:3"><a href="/hotes-avis" class="menu-lien" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li style="--i:4"><a href="/reserver" class="menu-lien" data-libelle="Réserver" aria-current="page">Réserver</a></li></ul>
+  <p><a class="bouton" href="tel:+33787610707">Appeler 07 87 61 07 07</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="po-perdu ecran" id="debut">
+  <figure class="media po-perdu-media" data-iris-centre data-fx="parallaxe" style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/coucher-grande-plage-mobile-640.webp 640w, /assets/images/coucher-grande-plage-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 50vw">
+    <img src="/assets/images/coucher-grande-plage-1280.webp" srcset="/assets/images/coucher-grande-plage-640.webp 640w, /assets/images/coucher-grande-plage-1280.webp 1280w, /assets/images/coucher-grande-plage-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 50vw" alt="Coucher de soleil sur la Grande Plage de Biarritz" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="po-perdu-texte">
+    <p class="surtitre po-surtitre">Réserver &amp; contact</p>
+    <h1 class="po-titre"><span class="po-ligne"><span>Votre code vous attend</span></span></h1>
+    <p class="po-cote masque-ecran-bas">Choisissez vos dates sur le site de réservation d&#39;OCEAN 7, ou envoyez-nous votre demande : Christian et Luda vous répondent.</p>
+    <p class="po-bloc po-info" data-info-cle>Dès 90 € la nuit · taxe de séjour comprise</p>
+    <p class="po-bloc po-actions">
+      <a class="bouton" href="#demande" data-action-principale data-sans-transition>Faire ma demande</a>
+      <a class="lien-fleche" href="https://reservation.elloha.com/Result/GetDetail" target="_blank" rel="noopener" aria-label="Réserver en ligne (Elloha), s&#39;ouvre dans un nouvel onglet">Réserver en ligne (Elloha)</a>
+    </p>
+  </div>
+</section>
+<section class="tarifs-page conteneur" id="tarifs" aria-labelledby="tarifsp-titre">
+  <div class="section-tete">
+    <p class="surtitre" data-anime>Tarifs par nuit</p>
+    <h2 id="tarifsp-titre" data-anime="lignes">Cinq saisons, deux tarifs</h2>
+  </div>
+  <div class="tableau-defile" tabindex="0" role="region" aria-labelledby="tarifsp-titre">
+    <table class="tableau-saisons" data-effet="tableau-saisons">
+      <thead><tr><th scope="col">Saison</th><th scope="col">1 ou 2 personnes</th><th scope="col">3 personnes</th></tr></thead>
+      <tbody><tr style="--i:0"><th scope="row"><span class="pastille pastille--1" aria-hidden="true"></span>Basse saison</th><td data-prix>90 €</td><td data-prix>105 €</td></tr><tr style="--i:1"><th scope="row"><span class="pastille pastille--2" aria-hidden="true"></span>Moyenne saison</th><td data-prix>125 €</td><td data-prix>138 €</td></tr><tr style="--i:2"><th scope="row"><span class="pastille pastille--3" aria-hidden="true"></span>Vacances</th><td data-prix>140 €</td><td data-prix>158 €</td></tr><tr style="--i:3"><th scope="row"><span class="pastille pastille--4" aria-hidden="true"></span>Haute saison</th><td data-prix>160 €</td><td data-prix>178 €</td></tr><tr style="--i:4"><th scope="row"><span class="pastille pastille--5" aria-hidden="true"></span>Très haute saison</th><td data-prix>180 €</td><td data-prix>198 €</td></tr></tbody>
+    </table>
+  </div>
+  <p class="tarifs-note">Tarifs relevés sur le site d&#39;OCEAN 7. Les dates des saisons et le prix exact s&#39;affichent au moment de choisir vos dates.</p>
+</section>
+<section class="demande fond-sable" id="demande" aria-labelledby="demande-titre">
+  <div class="conteneur demande-grille">
+    <div>
+      <p class="surtitre" data-anime>Demande de séjour</p>
+      <h2 id="demande-titre" data-anime="lignes">Vos dates, vos options</h2>
+      <p data-anime>Formulaire simulé : rien n&#39;est envoyé. Le site définitif le reliera à la réservation en ligne.</p>
+      <form class="formulaire" data-formulaire novalidate>
+        <div class="champs-2">
+          <p class="champ"><label for="f-arrivee">Arrivée</label><input id="f-arrivee" name="arrivee" type="date" required data-resa-arrivee></p>
+          <p class="champ"><label for="f-depart">Départ</label><input id="f-depart" name="depart" type="date" required data-resa-depart></p>
+        </div>
+        <p class="champ"><label for="f-voyageurs">Voyageurs</label>
+          <select id="f-voyageurs" name="voyageurs" data-resa-voyageurs><option value="1">1 adulte</option><option value="2" selected>2 adultes</option><option value="3">3 adultes</option><option value="3e">2 adultes et 1 enfant</option></select></p>
+        <p class="case"><input id="f-bebe" name="bebe" type="checkbox" data-resa-bebe><label for="f-bebe">Un bébé vient aussi (équipement gratuit)</label></p>
+        <p class="case case--sous"><input id="f-literie" name="literie" type="checkbox" data-resa-literie><label for="f-literie">Literie bébé (15 € par séjour)</label></p>
+        <p class="champ"><label for="f-animaux">Animaux</label>
+          <select id="f-animaux" name="animaux" data-resa-animaux><option value="0">Aucun</option><option value="1">1 animal</option><option value="2">2 animaux</option></select></p>
+        <p class="case"><input id="f-transfert" name="transfert" type="checkbox" data-resa-transfert><label for="f-transfert">Transfert depuis la gare ou l&#39;aéroport</label></p>
+        <p class="champ case--sous"><label for="f-heure">Heure d&#39;arrivée prévue</label>
+          <select id="f-heure" name="heure" data-resa-heure><option value="4">4 h</option><option value="5">5 h</option><option value="6">6 h</option><option value="7">7 h</option><option value="8">8 h</option><option value="9">9 h</option><option value="10">10 h</option><option value="11">11 h</option><option value="12">12 h</option><option value="13">13 h</option><option value="14">14 h</option><option value="15" selected>15 h</option><option value="16">16 h</option><option value="17">17 h</option><option value="18">18 h</option><option value="19">19 h</option><option value="20">20 h</option><option value="21">21 h</option><option value="22">22 h</option><option value="23">23 h</option></select></p>
+        <p class="case"><input id="f-bagagerie" name="bagagerie" type="checkbox" data-resa-bagagerie><label for="f-bagagerie">Bagagerie le jour du départ (12 €)</label></p>
+        <div class="champs-2">
+          <p class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" type="text" autocomplete="name" required></p>
+          <p class="champ"><label for="f-tel">Téléphone (WhatsApp de préférence)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></p>
+        </div>
+        <p class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></p>
+        <p class="champ"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="3"></textarea></p>
+        <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+        <p><button class="bouton" type="submit">Envoyer ma demande</button></p>
+        <p class="message-envoi" data-message-envoi role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <aside class="recap" aria-labelledby="recap-titre" data-effet="recap-options">
+      <h3 id="recap-titre">Vos options</h3>
+      <p class="recap-sejour" data-recap-sejour>—</p>
+      <ul class="recap-lignes" data-recap-lignes aria-live="polite"><li>Aucune option pour l&#39;instant</li></ul>
+      <p class="recap-total"><span>Options réglées sur place</span><strong data-recap-total data-prix>0 €</strong></p>
+      <p class="recap-officiel">Ou réservez directement en ligne : <a href="https://reservation.elloha.com/Result/GetDetail" target="_blank" rel="noopener">Réserver en ligne (Elloha)</a></p>
+    </aside>
+  </div>
+</section>
+<section class="annulation conteneur" id="annulation" aria-labelledby="annul-titre">
+  <p class="surtitre" data-anime>Conditions</p>
+  <h2 id="annul-titre" data-anime="lignes">Si vos plans changent</h2>
+  <div class="frise" data-effet="frise-annulation" data-visuel aria-hidden="true">
+    <span class="frise-zone frise-zone--libre" style="--de:0;--a:76"></span><span class="frise-zone frise-zone--moitie" style="--de:76;--a:88"></span><span class="frise-zone frise-zone--tout" style="--de:88;--a:100"></span>
+    <span class="frise-repere" style="--x:0">180 j</span><span class="frise-repere" style="--x:76">11 j</span><span class="frise-repere" style="--x:88">5 j</span><span class="frise-repere" style="--x:100">J</span>
+  </div>
+  <ul class="annul-cartes" data-anime="cascade">
+    <li><h3>Tarif standard flexible</h3><p>Annulation gratuite jusqu&#39;à 6 jours avant l&#39;arrivée ; ensuite, 100 % du séjour est retenu.</p></li>
+    <li><h3>Tarif semaine flexible</h3><p>Gratuit jusqu&#39;à 11 jours avant, 50 % retenus de 10 à 6 jours, 100 % ensuite.</p></li>
+    <li><h3>Dans les 24 h</h3><p>Une réservation s&#39;annule sans frais dans les 24 heures qui la suivent.</p></li>
+  </ul>
+</section>
+<section class="faq-page fond-bleu" id="faq" aria-labelledby="faq-titre">
+  <div class="conteneur faq-grille">
+    <div>
+      <p class="surtitre" data-anime>Questions pratiques</p>
+      <h2 id="faq-titre" data-anime="lignes">Avant de venir</h2>
+    </div>
+    <div class="faq-liste" data-anime="cascade"><details class="faq-item"><summary>À quelle heure puis-je arriver ?</summary><p>À partir de 15 h, à l&#39;heure de votre choix : la serrure est digitale. Le numéro de l&#39;appartement et les codes arrivent par WhatsApp dans les 24 h qui précèdent. Départ avant 11 h.</p></details><details class="faq-item"><summary>Le studio a-t-il vue sur la mer ?</summary><p>Non : la terrasse regarde la ville et la Rhune, à 180°. La mer est en bas, avec la sortie côté plage de la résidence.</p></details><details class="faq-item"><summary>Combien de personnes ?</summary><p>Jusqu&#39;à 3 adultes et 1 bébé : lit Queen size 160 × 200 et canapé convertible 105 × 195.</p></details><details class="faq-item"><summary>Mon chien peut-il venir ?</summary><p>Oui, jusqu&#39;à 2 animaux : 5 € par nuit ou 20 € par séjour, à régler sur place. Merci de protéger le mobilier et de retirer les poils au départ.</p></details><details class="faq-item"><summary>Où me garer ?</summary><p>Quatre places devant le porche, gratuites la première heure, pour décharger. Ensuite : quartier Saint-Charles (gratuit, moins de 10 min à pied) ou les parkings couverts de la Grande Plage et du Casino.</p></details><details class="faq-item"><summary>Et si j&#39;annule ?</summary><p>Tarif standard flexible : gratuit jusqu&#39;à 6 jours avant l&#39;arrivée, puis 100 % retenus. Tarif semaine flexible : gratuit jusqu&#39;à 11 jours avant, 50 % de 10 à 6 jours, puis 100 %. Les offres spéciales ne sont en général pas remboursables.</p></details><details class="faq-item"><summary>La taxe de séjour est-elle comprise ?</summary><p>Oui, elle est incluse dans le montant de la réservation.</p></details><details class="faq-item"><summary>Le logement est-il accessible en fauteuil ?</summary><p>Non : la salle de bain et les toilettes ne sont pas adaptées aux personnes à mobilité réduite.</p></details></div>
+  </div>
+</section>
+<section class="contact conteneur" id="contact" aria-labelledby="contact-titre">
+  <div>
+    <p class="surtitre" data-anime>Contact</p>
+    <h2 id="contact-titre" data-anime="lignes">Une question ?</h2>
+  </div>
+  <ul class="contact-liste" data-anime="cascade">
+    <li><span>Français, anglais</span><a href="tel:+33787610707">07 87 61 07 07</a></li>
+    <li><span>Français, russe</span><a href="tel:+33787237106">07 87 23 71 06</a></li>
+    <li><span>E-mail</span><a href="mailto:info@ocean7.fr">info@ocean7.fr</a></li>
+    <li><span>Adresse</span><strong>21 Ter avenue Édouard VII, 64200 Biarritz</strong></li>
+  </ul>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-clair.svg" alt="OCEAN 7" width="120" height="103" loading="lazy">
+      <p>21 Ter avenue Édouard VII, 64200 Biarritz</p>
+      <p>Français, English, Русский</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/appartement" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li><a href="/biarritz-acces" data-libelle="Biarritz &amp; accès">Biarritz &amp; accès</a></li><li><a href="/hotes-avis" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li><a href="/reserver" data-libelle="Réserver" aria-current="page">Réserver</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Contact</strong></p>
+      <ul>
+        <li><a href="tel:+33787610707">07 87 61 07 07 (FR, EN)</a></li>
+        <li><a href="tel:+33787237106">07 87 23 71 06 (FR, RU)</a></li>
+        <li><a href="mailto:info@ocean7.fr">info@ocean7.fr</a></li>
+        <li><a href="https://www.instagram.com/biarritz_ocean7/" target="_blank" rel="noopener" aria-label="Instagram @biarritz_ocean7, s&#39;ouvre dans un nouvel onglet">Instagram @biarritz_ocean7</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : les réservations et formulaires sont simulés, rien n&#39;est envoyé.</p><p>Mentions légales · Politique de confidentialité : à compléter</p><p>© OCEAN 7</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33787610707">Appeler</a>
+  <a class="bouton" href="/reserver#demande" data-libelle="Réserver">Réserver</a>
+</div>
+</body>
+</html>

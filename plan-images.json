@@ -1,0 +1,274 @@
+[
+ {
+  "source": "recu/site/ocean7-recu/logo.jpg",
+  "nom": "logo-source",
+  "role": "logo",
+  "alt": "OCEAN 7"
+ },
+ {
+  "source": "recu/site/ocean7-recu/quelques-avis-autres-avis-3.png",
+  "nom": "ouverture-tentes",
+  "role": "ouverture",
+  "ratio": "2:1",
+  "largeurs": [
+   640,
+   1280,
+   1536
+  ],
+  "mobile": "4:5",
+  "beaute": 5,
+  "alt": "Tentes de plage rayées alignées sur la Grande Plage de Biarritz, le phare au loin",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/site/ocean7-recu/salon-chambre-lit-queen.png",
+  "nom": "studio-salon",
+  "role": "section-fond",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "La pièce à vivre du studio : lit Queen size, papier peint feuillage, télévision et fenêtre lumineuse"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-20.jpg",
+  "nom": "studio-lit",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Lit fait au carré, serviettes roulées sur le couvre-lit à motif d'éventails"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-19.jpg",
+  "nom": "studio-cuisine",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Le coin cuisine : plaques à induction, micro-ondes, lave-vaisselle et étagères"
+ },
+ {
+  "source": "recu/site/ocean7-recu/ocean-7-salle-bain.jpg",
+  "nom": "studio-bain",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Salle de bain rénovée : vasque, miroir gravé OCEAN 7 et serviettes de plage rayées"
+ },
+ {
+  "source": "recu/site/ocean7-recu/petite-terrasse-orientee-est.jpg",
+  "nom": "terrasse",
+  "role": "section-fond",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "La terrasse : mur végétal, table ronde et petit-déjeuner face aux toits de Biarritz",
+  "page": "appartement"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-22.jpg",
+  "nom": "petit-dejeuner",
+  "role": "galerie",
+  "ratio": "9:16",
+  "largeurs": [
+   480,
+   720,
+   1080
+  ],
+  "beaute": 4,
+  "alt": "Croissants, jus d'orange et café sur la table de la terrasse"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-30.jpg",
+  "nom": "vue-toits",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   720,
+   1080
+  ],
+  "beaute": 4,
+  "alt": "Vue plongeante depuis le 7e étage sur les toits et les façades de Biarritz"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-37.jpg",
+  "nom": "grande-plage-palais",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "beaute": 4,
+  "mobile": "4:5",
+  "alt": "La Grande Plage au soleil couchant, l'Hôtel du Palais et la résidence Victoria Surf",
+  "page": "biarritz-acces"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-9.jpg",
+  "nom": "piscine",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "La piscine extérieure de la résidence Victoria Surf, le Palais au fond"
+ },
+ {
+  "source": "recu/site/ocean7-recu/hall-entree-principale-victoria.jpg",
+  "nom": "hall",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Le hall d'entrée principal de la résidence Victoria Surf"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-32.jpg",
+  "nom": "surfeur",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Un surfeur, planche bleue sous le bras, au bord de l'eau sur la Grande Plage"
+ },
+ {
+  "source": "recu/derive/coucher-sans-credit.jpg",
+  "nom": "coucher-grande-plage",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "beaute": 5,
+  "mobile": "4:5",
+  "alt": "Coucher de soleil sur la Grande Plage, le sable mouillé qui reflète le ciel",
+  "page": "reserver"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-7.jpg",
+  "nom": "phare-rocher",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Le phare de Biarritz au-dessus des rochers et de la plage"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-24.jpg",
+  "nom": "palais-or",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 5,
+  "alt": "La façade de brique de l'Hôtel du Palais dorée par le soleil du soir"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-4.jpg",
+  "nom": "eglise-orthodoxe",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "L'église orthodoxe Saint-Alexandre et ses coupoles, à 200 m"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-10.jpg",
+  "nom": "rocher-vierge",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Le Rocher de la Vierge et la côte rocheuse, la ville en arrière-plan"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-38.jpg",
+  "nom": "montagne-basque",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Crêtes vertes de la montagne basque, vues depuis l'Artzamendi"
+ },
+ {
+  "source": "recu/site/ocean7-recu/arrivee-faqs-infos.jpg",
+  "nom": "residence",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "beaute": 4,
+  "alt": "La résidence Victoria Surf vue d'en bas, balcons blancs et fleurs jaunes au premier plan"
+ },
+ {
+  "source": "recu/site/ocean7-recu/christian-luda-hotes.jpg",
+  "nom": "hotes",
+  "role": "portrait",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   600
+  ],
+  "beaute": 3,
+  "alt": "Christian et Luda, les hôtes d'Ocean 7, souriants au soleil",
+  "page": "hotes-avis"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-15.jpg",
+  "nom": "accueil-table",
+  "role": "section-fond",
+  "ratio": "3:2",
+  "beaute": 4,
+  "mobile": "4:5",
+  "alt": "La table du studio préparée pour l'arrivée, verres et boissons de bienvenue, la fenêtre sur la ville"
+ },
+ {
+  "source": "recu/site/ocean7-recu/parapluie-parasol-tapis-plage.jpg",
+  "nom": "placard-plage",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   720
+  ],
+  "beaute": 3,
+  "alt": "Le placard de l'entrée : parapluie, parasol et tapis de plage prêts à servir"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-40.jpg",
+  "nom": "chambre-soir",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 4,
+  "alt": "La pièce à vivre le soir, lampes de chevet allumées"
+ },
+ {
+  "source": "recu/site/ocean7-recu/ocean-7-coin-lecture.jpg",
+  "nom": "coin-lecture",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   720,
+   1080
+  ],
+  "beaute": 3,
+  "alt": "Le canapé convertible, coin lecture et couchage d'appoint"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-3.jpg",
+  "nom": "coin-repas",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "Le coin repas : table pliante en verre, chaises blanches et étagères"
+ },
+ {
+  "source": "recu/site/ocean7-recu/grande-plage-biarritz-pied.jpg",
+  "nom": "grande-plage-colline",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "La Grande Plage vue depuis le sentier du littoral, le phare au loin"
+ },
+ {
+  "source": "recu/site/ocean7-recu/bienvenue-ongi-etorri-33.jpg",
+  "nom": "rocher-mer",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "alt": "Rochers et eau turquoise au pied du Rocher de la Vierge"
+ },
+ {
+  "source": "recu/site/ocean7-recu/galerie.jpg",
+  "nom": "phare-vague",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 4,
+  "alt": "Une vague se brise au pied du phare de Biarritz"
+ }
+]

@@ -1,0 +1,359 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Réserver",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Contact",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette : les réservations et formulaires sont simulés, rien n'est envoyé.",
+    "legal": "Mentions légales · Politique de confidentialité : à compléter",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Biarritz · 7e étage",
+    "langues": "Français, English, Русский",
+    "suivre": "Instagram @biarritz_ocean7",
+    "resaOfficielle": "Réserver en ligne (Elloha)",
+    "nouvelOnglet": "s'ouvre dans un nouvel onglet"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "OCEAN 7 · Studio avec terrasse face à la Grande Plage de Biarritz",
+      "description": "Studio de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf : piscine de juin à septembre, sortie directe sur la Grande Plage, dès 90 € la nuit.",
+      "nav": "Accueil",
+      "partageAlt": "OCEAN 7, piscine et plage aux pieds, tentes rayées de la Grande Plage",
+      "accroche": "Piscine et plage aux pieds"
+    },
+    "appartement": {
+      "titre": "L'appartement · OCEAN 7, Biarritz",
+      "description": "27 m², terrasse, lit Queen size, coin cuisine complet, salle de bain rénovée : le studio pièce par pièce, ses services et leurs prix.",
+      "nav": "L'appartement",
+      "partageAlt": "La terrasse d'OCEAN 7 et son petit-déjeuner face aux toits",
+      "accroche": "27 m², tout est là"
+    },
+    "biarritz-acces": {
+      "titre": "Biarritz et accès · OCEAN 7",
+      "description": "Venir en train, en avion ou en voiture, se garer, se déplacer, et tout ce qui se fait à pied depuis la résidence Victoria Surf.",
+      "nav": "Biarritz & accès",
+      "partageAlt": "La Grande Plage, l'Hôtel du Palais et la résidence Victoria Surf au couchant",
+      "accroche": "Biarritz à pied"
+    },
+    "hotes-avis": {
+      "titre": "Les hôtes et les avis · OCEAN 7",
+      "description": "Christian et Luda vous accueillent en cinq langues. Ce que disent les voyageurs venus de Booking, Airbnb, Tripadvisor et Google.",
+      "nav": "Hôtes & avis",
+      "partageAlt": "Christian et Luda, les hôtes d'OCEAN 7",
+      "accroche": "Christian, Luda et vos avis"
+    },
+    "reserver": {
+      "titre": "Réserver et contact · OCEAN 7",
+      "description": "Tarifs par saison, demande de séjour, conditions d'annulation, arrivée et questions pratiques. Téléphone : 07 87 61 07 07.",
+      "nav": "Réserver",
+      "partageAlt": "Coucher de soleil sur la Grande Plage de Biarritz",
+      "accroche": "Votre code vous attend"
+    },
+    "404": {
+      "titre": "Page introuvable · OCEAN 7",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "ouverture": {
+      "surtitre": "Biarritz · Résidence Victoria Surf · 7e étage",
+      "titre1": "Piscine",
+      "titre2": "et plage",
+      "titre3": "aux pieds",
+      "texte": "Un studio de 27 m² avec terrasse, face à la Grande Plage. La piscine de juin à septembre, la sortie côté plage au niveau −1, et toute la ville à pied.",
+      "action": "Voir les disponibilités",
+      "moment": "Appuyez sur 7",
+      "info": "Dès 90 € la nuit · arrivée dès 15 h",
+      "alt": "Tentes de plage rayées alignées sur la Grande Plage de Biarritz"
+    },
+    "reperes": {
+      "titre": "OCEAN 7 en quatre repères",
+      "surface": "Un studio, et une terrasse",
+      "etage": "Étage, avec ascenseur",
+      "personnes": "Adultes, et 1 bébé",
+      "horaires": "Arrivée dès 15 h, départ avant 11 h"
+    },
+    "moment": {
+      "surtitre": "Du lit à la vague",
+      "titre": "Appuyez sur 7",
+      "texte": "Quatre arrêts dans la résidence Victoria Surf : choisissez un niveau.",
+      "groupe": "Choisir un niveau de la résidence",
+      "afficheur": "Niveau affiché",
+      "plan": "Coupe illustrée de la résidence Victoria Surf : le studio au 7e étage, le hall, la piscine et la sortie côté plage."
+    },
+    "studio": {
+      "surtitre": "Le studio",
+      "titre": "27 m², tout est là",
+      "texte": "Un lit Queen size et sa literie d'hôtel, un canapé convertible, un coin cuisine complet, une salle de bain rénovée et des toilettes à part. Les voyageurs le disent : rien ne manque.",
+      "liste": "Déjà sur place",
+      "lien": "Le studio pièce par pièce",
+      "coche1": "WiFi jusqu'à 1 Gb/s",
+      "coche2": "Netflix et Prime Video",
+      "coche3": "Nespresso et lave-vaisselle",
+      "coche4": "Lave-linge et peignoirs",
+      "coche5": "Parasol et tapis de plage"
+    },
+    "vue": {
+      "surtitre": "La vue, sans détour",
+      "titre": "La ville en face, la mer en bas",
+      "texte": "La terrasse regarde l'est : les toits de Biarritz, la basilique, et la Rhune au loin, sur 180°. Le soleil s'y lève au petit-déjeuner. La mer, elle, est au pied de la résidence : on la rejoint par la sortie côté plage.",
+      "gauche": "Biarritz",
+      "droite": "La Rhune",
+      "alt": "La terrasse : table ronde et petit-déjeuner face aux toits de Biarritz"
+    },
+    "tarifs": {
+      "surtitre": "Tarifs par nuit",
+      "titre": "Dès 90 € la nuit",
+      "texte": "Le prix dépend de la saison et du nombre de voyageurs, taxe de séjour comprise. Le tarif exact s'affiche dès que vous choisissez vos dates.",
+      "deux": "Par nuit, pour 1 ou 2 personnes ; en petit, le tarif à 3",
+      "trois": "à 3",
+      "action": "Choisir mes dates",
+      "note": "Tableau des tarifs d'OCEAN 7 ; dates des saisons données à la réservation."
+    },
+    "avis": {
+      "surtitre": "Ils y ont dormi",
+      "titre": "28 avis, presque tous à 10",
+      "texte": "Venus d'Irlande, du Brésil, d'Australie ou de Norvège, ils retiennent l'emplacement, la propreté et des hôtes aux petits soins. Quelques-uns regrettent de ne pas voir la mer : on vous le dit aussi.",
+      "lien": "Lire les 28 avis",
+      "resume": "En bref :"
+    },
+    "apied": {
+      "surtitre": "Depuis la résidence",
+      "titre": "Tout Biarritz à pied",
+      "texte": "Du sable au Rocher de la Vierge, tout tient en moins de 1,5 km.",
+      "lien": "Venir, se garer, se déplacer",
+      "alt": "Le phare de Biarritz au-dessus des rochers et de la plage"
+    },
+    "hotes": {
+      "surtitre": "Vos hôtes",
+      "titre": "Christian et Luda",
+      "texte": "Christian est géographe, Luda est artiste peintre. Ils vous accueillent à la gare si vous le voulez, laissent quelques boissons de bienvenue, et restent joignables sans jamais s'imposer.",
+      "langues": "Ils parlent français, anglais, russe, un peu d'espagnol et d'allemand.",
+      "lien": "Les hôtes et les avis",
+      "alt": "Christian et Luda, les hôtes d'OCEAN 7"
+    },
+    "fin": {
+      "surtitre": "Arrivée autonome",
+      "titre": "Votre code vous attend au 7e",
+      "texte": "Choisissez vos dates : les codes de la résidence et du studio arrivent par WhatsApp la veille de votre arrivée.",
+      "action": "Voir les disponibilités",
+      "appeler": "Appeler le 07 87 61 07 07",
+      "clavier": "Serrure digitale du studio",
+      "alt": "La table du studio préparée pour l'arrivée, boissons de bienvenue"
+    }
+  },
+  "appartement": {
+    "ouverture": {
+      "surtitre": "L'appartement · 7e étage",
+      "titre": "27 m², tout est là",
+      "texte": "Un studio-appartement rénové, classé meublé de tourisme 2 étoiles, avec sa terrasse plein est sur la ville.",
+      "action": "Voir les disponibilités",
+      "info": "Jusqu'à 3 adultes et 1 bébé",
+      "alt": "La terrasse : mur végétal, table ronde et petit-déjeuner face aux toits"
+    },
+    "pieces": {
+      "surtitre": "Pièce par pièce",
+      "titre": "Ce qui vous attend"
+    },
+    "galerie": {
+      "surtitre": "En images",
+      "titre": "Le studio, de jour comme de soir"
+    },
+    "residence": {
+      "surtitre": "La résidence Victoria Surf",
+      "titre": "Piscine, hall et plage",
+      "texte": "La piscine extérieure, privée et sécurisée, ouvre de juin à septembre. Le hall reçoit vos viennoiseries commandées la veille, et la sortie côté plage vous pose sur le sable.",
+      "piscine": "Piscine de juin à septembre",
+      "hall": "Hall et accueil",
+      "residence": "La résidence côté ville"
+    },
+    "services": {
+      "surtitre": "Services",
+      "titre": "Les petits plus, et leur prix",
+      "texte": "À demander au moment de réserver, réglés sur place."
+    },
+    "transfert": {
+      "titre": "Le transfert, heure par heure",
+      "texte": "Accueil à la gare ou à l'aéroport de Biarritz, trajet et installation. Le prix dépend de l'heure d'arrivée.",
+      "aucun": "Avec les hôtes",
+      "heure": "Heure d'arrivée",
+      "prix": "Prix du transfert à cette heure",
+      "offert": "Un transfert de jour offert pour un séjour de plus de 7 jours."
+    },
+    "fin": {
+      "titre": "Dès 90 € la nuit",
+      "texte": "Taxe de séjour comprise, ménage et linge inclus.",
+      "action": "Voir les disponibilités"
+    }
+  },
+  "acces": {
+    "ouverture": {
+      "surtitre": "Biarritz & accès",
+      "titre": "Ici, tout se fait à pied",
+      "texte": "La résidence Victoria Surf donne sur la Grande Plage, à deux pas du Casino, de la mairie et de l'office de tourisme.",
+      "action": "Comment venir",
+      "info": "Gare à 3,5 km · aéroport à 3,4 km",
+      "alt": "La Grande Plage au couchant, l'Hôtel du Palais et la résidence Victoria Surf"
+    },
+    "venir": {
+      "surtitre": "Venir",
+      "titre": "Train, avion, voiture",
+      "trains": "En train jusqu'à Biarritz"
+    },
+    "apied": {
+      "surtitre": "À pied depuis la résidence",
+      "titre": "De 0 à 1,5 km",
+      "texte": "Les distances données par OCEAN 7, depuis le porche de la résidence."
+    },
+    "garer": {
+      "surtitre": "Stationner",
+      "titre": "Où laisser la voiture",
+      "texte": "Arrêt minute devant le porche, feux de détresse, pour décharger les bagages. En juillet et en août, le parking de la résidence est presque impossible : venir en train est plus simple."
+    },
+    "deplacer": {
+      "surtitre": "Se déplacer",
+      "titre": "Sans voiture, sans souci"
+    },
+    "visites": {
+      "surtitre": "Idées de sorties",
+      "titre": "À voir autour"
+    },
+    "fin": {
+      "titre": "Le 7e étage vous attend",
+      "texte": "Arrivée autonome dès 15 h, à l'heure de votre choix.",
+      "action": "Réserver mes dates"
+    }
+  },
+  "hotes": {
+    "ouverture": {
+      "surtitre": "Hôtes & avis",
+      "nombre": "28",
+      "titre": "avis, et deux hôtes",
+      "texte": "Christian et Luda Jost accueillent les voyageurs d'OCEAN 7 avec discrétion et attention. Voici ce qu'en disent ceux qui sont venus.",
+      "action": "Lire les avis",
+      "info": "Notes de 7 à 10 sur 10 · Booking, Airbnb, Tripadvisor, Google",
+      "alt": "Christian et Luda, les hôtes d'OCEAN 7",
+      "legende": "Christian et Luda"
+    },
+    "eux": {
+      "surtitre": "Qui sommes-nous ?",
+      "titre": "Un géographe et une artiste peintre",
+      "texte": "Christian est géographe et professeur émérite. Luda est artiste peintre ; elle a aussi accompagné des formateurs et travaillé dans le monde associatif. Un couple, trois grands enfants, et une règle : être à l'écoute, attentifs, et discrets.",
+      "langues": "Bienvenue dans cinq langues"
+    },
+    "avis": {
+      "surtitre": "Les avis",
+      "titre": "Ce qu'ils retiennent",
+      "texte": "Avis résumés : les textes complets sont sur Booking, Airbnb, Tripadvisor et Google.",
+      "filtre": "Filtrer par plateforme",
+      "tous": "Tous",
+      "aucun": "Aucun avis pour ce filtre."
+    },
+    "themes": {
+      "surtitre": "Ce qui revient",
+      "titre": "Quatre mots, encore et encore",
+      "t1": "L'emplacement",
+      "t2": "La propreté",
+      "t3": "L'équipement",
+      "t4": "Les hôtes",
+      "texte": "Et une réserve, dite honnêtement : la vue est côté ville, pas côté mer."
+    },
+    "fin": {
+      "titre": "À votre tour",
+      "texte": "Christian et Luda répondent en français, en anglais et en russe.",
+      "action": "Écrire aux hôtes"
+    }
+  },
+  "reserver": {
+    "ouverture": {
+      "surtitre": "Réserver & contact",
+      "titre": "Votre code vous attend",
+      "texte": "Choisissez vos dates sur le site de réservation d'OCEAN 7, ou envoyez-nous votre demande : Christian et Luda vous répondent.",
+      "action": "Faire ma demande",
+      "info": "Dès 90 € la nuit · taxe de séjour comprise",
+      "alt": "Coucher de soleil sur la Grande Plage de Biarritz"
+    },
+    "tarifs": {
+      "surtitre": "Tarifs par nuit",
+      "titre": "Cinq saisons, deux tarifs",
+      "saison": "Saison",
+      "deux": "1 ou 2 personnes",
+      "trois": "3 personnes",
+      "note": "Tarifs relevés sur le site d'OCEAN 7. Les dates des saisons et le prix exact s'affichent au moment de choisir vos dates."
+    },
+    "demande": {
+      "surtitre": "Demande de séjour",
+      "titre": "Vos dates, vos options",
+      "texte": "Formulaire simulé : rien n'est envoyé. Le site définitif le reliera à la réservation en ligne.",
+      "arrivee": "Arrivée",
+      "depart": "Départ",
+      "voyageurs": "Voyageurs",
+      "v1": "1 adulte",
+      "v2": "2 adultes",
+      "v3": "3 adultes",
+      "v4": "2 adultes et 1 enfant",
+      "bebe": "Un bébé vient aussi (équipement gratuit)",
+      "literie": "Literie bébé (15 € par séjour)",
+      "animaux": "Animaux",
+      "a0": "Aucun",
+      "a1": "1 animal",
+      "a2": "2 animaux",
+      "transfert": "Transfert depuis la gare ou l'aéroport",
+      "heure": "Heure d'arrivée prévue",
+      "bagagerie": "Bagagerie le jour du départ (12 €)",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone (WhatsApp de préférence)",
+      "message": "Message",
+      "envoyer": "Envoyer ma demande",
+      "recap": "Vos options",
+      "nuits": "nuits",
+      "nuit": "nuit",
+      "options": "Options réglées sur place",
+      "rien": "Aucune option pour l'instant",
+      "offert": "Transfert de jour offert (plus de 7 jours)",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "officiel": "Ou réservez directement en ligne :"
+    },
+    "annulation": {
+      "surtitre": "Conditions",
+      "titre": "Si vos plans changent",
+      "standard": "Tarif standard flexible",
+      "standardTexte": "Annulation gratuite jusqu'à 6 jours avant l'arrivée ; ensuite, 100 % du séjour est retenu.",
+      "semaine": "Tarif semaine flexible",
+      "semaineTexte": "Gratuit jusqu'à 11 jours avant, 50 % retenus de 10 à 6 jours, 100 % ensuite.",
+      "retractation": "Dans les 24 h",
+      "retractationTexte": "Une réservation s'annule sans frais dans les 24 heures qui la suivent."
+    },
+    "faq": {
+      "surtitre": "Questions pratiques",
+      "titre": "Avant de venir"
+    },
+    "contact": {
+      "surtitre": "Contact",
+      "titre": "Une question ?",
+      "tel1": "Français, anglais",
+      "tel2": "Français, russe",
+      "email": "E-mail",
+      "adresse": "Adresse"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page a pris le large",
+    "texte": "Elle n'existe pas ou plus. La plage, elle, est toujours au niveau −1.",
+    "retour": "Remonter à l'accueil",
+    "info": "Erreur 404",
+    "dessin": "Une tente de plage rayée, seule sur le sable"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "siteActuel": "www.ocean7.fr",
+  "pagesTypes": ["/", "/appartement", "/biarritz-acces", "/hotes-avis", "/reserver"],
+  "effets": ["coupe-ascenseur", "vagues-ouverture", "afficheur-etage", "liste-cochee", "soleil-levant", "tentes-tarifs", "tampons-notes", "barres-apied", "bienvenue-langues", "code-serrure", "metre-ruban", "ruban-24h", "trajets-train", "ondes-distances", "compte-avis", "langues-hotes", "tableau-saisons", "recap-options", "frise-annulation", "tente-404"]
+}

@@ -1,0 +1,74 @@
+{
+  "dossier": "/home/claude/projet/ocean7-maquette/recu/derive",
+  "date": "2026-12-05T13:11:50.278Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "coucher-sans-credit.jpg",
+      "nom": "coucher-sans-credit",
+      "drapeau": null,
+      "largeur": 1790,
+      "hauteur": 1002,
+      "ratio": "16:9",
+      "ratio_valeur": 1.786,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 377009,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        57
+      ],
+      "cadrage_css": "62% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 45.5,
+        "bruit": 0.95,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f0ece8f8f8ccb0f8",
+      "drapeaux": []
+    }
+  ]
+}

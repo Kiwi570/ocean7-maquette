@@ -1,0 +1,16 @@
+{
+  "nom": "OCEAN 7",
+  "adresse": "https://ocean7-maquette.vercel.app",
+  "siteActuel": "www.ocean7.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "appartement", "biarritz-acces", "hotes-avis", "reserver"],
+  "actionEntete": { "page": "reserver", "ancre": "demande" },
+  "couleurs": { "fond": "#F7F8F6", "texte": "#0F2A3D", "voile": "#0F3550", "theme": "#F7F8F6", "ouverture": "#0F3550", "menu": "#0F3550" },
+  "formeVoile": "vague",
+  "contact": { "telephone": "07 87 61 07 07", "telephoneLien": "+33787610707", "telephone2": "07 87 23 71 06", "telephone2Lien": "+33787237106", "email": "info@ocean7.fr", "adresse": "21 Ter avenue Édouard VII, 64200 Biarritz" },
+  "reservation": "https://reservation.elloha.com/",
+  "polices": ["/assets/fonts/bsd-800.woff2", "/assets/fonts/figtree-400.woff2"],
+  "imagePartage": "ouverture-tentes-1280.webp",
+  "curseur": false
+}

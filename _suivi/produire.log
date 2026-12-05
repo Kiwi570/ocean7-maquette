@@ -1,0 +1,106 @@
+OK logo-source-240.webp 240x207 6 Ko
+OK logo-source-480.webp 480x413 12 Ko
+OK ouverture-tentes-640.webp 640x800 71 Ko
+OK ouverture-tentes-960.webp 960x1200 112 Ko
+OK ouverture-tentes-mobile-640.webp 640x800 71 Ko
+OK ouverture-tentes-mobile-1080.webp 1080x1350 129 Ko
+   ouverture-tentes : 1280 retirées du srcset (source 819 px de large après recadrage) : faible
+   A REGARDER ouverture-tentes : agrandie 1,17 fois (source de 819 px après recadrage)
+OK studio-salon-640.webp 640x480 53 Ko
+OK studio-salon-1280.webp 1280x960 167 Ko
+OK studio-salon-mobile-640.webp 640x1138 85 Ko
+   A REGARDER studio-salon : sans 1920 px (source de 1152 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans
+   A REGARDER studio-salon : version téléphone sans 1080 px (source trop petite)
+   A REGARDER studio-salon : agrandie 1,11 fois (source de 1152 px après recadrage)
+OK studio-lit-480.webp 480x360 40 Ko
+OK studio-lit-640.webp 640x480 69 Ko
+OK studio-lit-1168.webp 1168x876 198 Ko
+OK studio-cuisine-480.webp 480x360 19 Ko
+OK studio-cuisine-640.webp 640x480 30 Ko
+OK studio-cuisine-1168.webp 1168x876 73 Ko
+OK studio-bain-480.webp 480x360 20 Ko
+OK studio-bain-640.webp 640x480 30 Ko
+OK studio-bain-1168.webp 1168x876 65 Ko
+OK terrasse-640.webp 640x640 85 Ko
+OK terrasse-960.webp 960x960 167 Ko
+OK terrasse-1280.webp 1280x1280 256 Ko
+OK terrasse-mobile-640.webp 640x1138 126 Ko
+OK terrasse-mobile-1080.webp 1080x1921 237 Ko
+OK petit-dejeuner-480.webp 480x853 83 Ko
+OK petit-dejeuner-720.webp 720x1280 145 Ko
+OK petit-dejeuner-1080.webp 1080x1920 233 Ko
+OK vue-toits-480.webp 480x640 52 Ko
+OK vue-toits-720.webp 720x960 95 Ko
+OK vue-toits-1080.webp 1080x1440 170 Ko
+OK grande-plage-palais-640.webp 640x360 34 Ko
+OK grande-plage-palais-1280.webp 1280x720 105 Ko
+OK grande-plage-palais-1920.webp 1920x1080 179 Ko
+OK grande-plage-palais-mobile-640.webp 640x800 54 Ko
+OK grande-plage-palais-mobile-1080.webp 1080x1349 103 Ko
+OK piscine-480.webp 480x360 25 Ko
+OK piscine-640.webp 640x480 40 Ko
+OK piscine-1168.webp 1168x876 101 Ko
+OK hall-480.webp 480x360 18 Ko
+OK hall-640.webp 640x480 26 Ko
+OK hall-1168.webp 1168x876 54 Ko
+OK surfeur-480.webp 480x360 11 Ko
+OK surfeur-640.webp 640x480 16 Ko
+OK surfeur-1168.webp 1168x876 35 Ko
+OK coucher-grande-plage-640.webp 640x360 31 Ko
+OK coucher-grande-plage-1280.webp 1280x720 103 Ko
+OK coucher-grande-plage-1920.webp 1920x1080 187 Ko
+OK coucher-grande-plage-mobile-640.webp 640x800 50 Ko
+OK coucher-grande-plage-mobile-1080.webp 1080x1351 109 Ko
+   A REGARDER coucher-grande-plage : agrandie 1,07 fois (source de 1790 px après recadrage)
+OK phare-rocher-480.webp 480x360 22 Ko
+OK phare-rocher-640.webp 640x480 38 Ko
+OK phare-rocher-1168.webp 1168x876 111 Ko
+OK palais-or-480.webp 480x360 28 Ko
+OK palais-or-640.webp 640x480 47 Ko
+OK palais-or-1168.webp 1168x876 127 Ko
+OK eglise-orthodoxe-480.webp 480x360 29 Ko
+OK eglise-orthodoxe-640.webp 640x480 49 Ko
+OK eglise-orthodoxe-1168.webp 1168x876 149 Ko
+OK rocher-vierge-480.webp 480x360 36 Ko
+OK rocher-vierge-640.webp 640x480 60 Ko
+OK rocher-vierge-1168.webp 1168x876 184 Ko
+OK montagne-basque-480.webp 480x360 44 Ko
+OK montagne-basque-640.webp 640x480 76 Ko
+OK montagne-basque-1168.webp 1168x876 222 Ko
+OK residence-640.webp 640x360 49 Ko
+OK residence-1280.webp 1280x720 123 Ko
+OK residence-1920.webp 1920x1080 185 Ko
+OK residence-mobile-640.webp 640x1138 73 Ko
+   A REGARDER residence : version téléphone sans 1080 px (source trop petite)
+   A REGARDER residence : agrandie 1,17 fois (source de 1641 px après recadrage)
+OK hotes-480.webp 480x320 17 Ko
+OK hotes-600.webp 600x400 21 Ko
+OK accueil-table-640.webp 640x427 38 Ko
+OK accueil-table-1280.webp 1280x853 116 Ko
+OK accueil-table-1920.webp 1920x1280 217 Ko
+OK accueil-table-mobile-640.webp 640x800 41 Ko
+OK accueil-table-mobile-1080.webp 1080x1350 91 Ko
+OK placard-plage-480.webp 480x640 13 Ko
+OK placard-plage-720.webp 720x960 23 Ko
+OK chambre-soir-480.webp 480x270 31 Ko
+OK chambre-soir-640.webp 640x360 54 Ko
+OK chambre-soir-960.webp 960x540 109 Ko
+OK coin-lecture-480.webp 480x640 26 Ko
+OK coin-lecture-720.webp 720x960 44 Ko
+OK coin-lecture-1080.webp 1080x1440 74 Ko
+OK coin-repas-480.webp 480x360 17 Ko
+OK coin-repas-640.webp 640x480 28 Ko
+OK coin-repas-960.webp 960x720 58 Ko
+OK grande-plage-colline-480.webp 480x360 41 Ko
+OK grande-plage-colline-640.webp 640x480 71 Ko
+OK grande-plage-colline-960.webp 960x720 156 Ko
+OK rocher-mer-480.webp 480x360 31 Ko
+OK rocher-mer-640.webp 640x480 52 Ko
+OK rocher-mer-960.webp 960x720 110 Ko
+OK phare-vague-480.webp 480x270 19 Ko
+OK phare-vague-640.webp 640x360 33 Ko
+OK phare-vague-960.webp 960x540 62 Ko
+A REGARDER : image(s) trop faibles pour leur emplacement (une ouverture ou un fond veut 4 ou 5 : meilleure photo du client ou image Grok) :
+   ouverture-tentes (ouverture, 5/5, faible)
+
+29 produites, 0 inchangées, 0 en échec. Fiche : donnees/images.json

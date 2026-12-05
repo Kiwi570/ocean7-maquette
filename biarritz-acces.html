@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biarritz et accès · OCEAN 7</title>
+<meta name="description" content="Venir en train, en avion ou en voiture, se garer, se déplacer, et tout ce qui se fait à pied depuis la résidence Victoria Surf.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ocean7-maquette.vercel.app/biarritz-acces">
+<style>:root{--fond:#F7F8F6;--texte:#0F2A3D;--voile-fond:#0F3550;--ouverture-fond:#0F3550;--menu-fond:#0F3550}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bsd-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F7F8F6">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OCEAN 7">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Biarritz et accès · OCEAN 7">
+<meta property="og:description" content="Venir en train, en avion ou en voiture, se garer, se déplacer, et tout ce qui se fait à pied depuis la résidence Victoria Surf.">
+<meta property="og:url" content="https://ocean7-maquette.vercel.app/biarritz-acces">
+<meta property="og:image" content="https://ocean7-maquette.vercel.app/assets/partage/biarritz-acces-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Grande Plage, l&#39;Hôtel du Palais et la résidence Victoria Surf au couchant">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VacationRental","name":"OCEAN 7","url":"https://ocean7-maquette.vercel.app/","telephone":"+33787610707","email":"info@ocean7.fr","description":"Studio-appartement de 27 m² avec terrasse au 7e étage de la résidence Victoria Surf, face à la Grande Plage de Biarritz : piscine de juin à septembre, accès direct à la plage, jusqu'à 3 adultes et 1 bébé.","address":{"@type":"PostalAddress","streetAddress":"21 Ter avenue Édouard VII","postalCode":"64200","addressLocality":"Biarritz","addressCountry":"FR"},"checkinTime":"15:00","checkoutTime":"11:00","petsAllowed":true,"containsPlace":{"@type":"Accommodation","floorSize":{"@type":"QuantitativeValue","value":27,"unitCode":"MTK"},"occupancy":{"@type":"QuantitativeValue","maxValue":3}},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Piscine extérieure (juin à septembre)","value":true},{"@type":"LocationFeatureSpecification","name":"Terrasse","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi","value":true}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="83"><span data-voile-libelle>Biarritz &amp; accès</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="150" height="130" data-ouverture-objet>
+  <p class="ouverture-nom" aria-hidden="true"><span class="intro-fleche">▲</span><span class="intro-etage">0</span></p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Biarritz · 7e étage</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="OCEAN 7" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="58" height="50"><span class="visuellement-cache">OCEAN 7</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/appartement" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li><a href="/biarritz-acces" data-libelle="Biarritz &amp; accès" aria-current="page">Biarritz &amp; accès</a></li><li><a href="/hotes-avis" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li><a href="/reserver" data-libelle="Réserver">Réserver</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/reserver#demande" data-libelle="Réserver">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/appartement" class="menu-lien" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li style="--i:2"><a href="/biarritz-acces" class="menu-lien" data-libelle="Biarritz &amp; accès" aria-current="page">Biarritz &amp; accès</a></li><li style="--i:3"><a href="/hotes-avis" class="menu-lien" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li style="--i:4"><a href="/reserver" class="menu-lien" data-libelle="Réserver">Réserver</a></li></ul>
+  <p><a class="bouton" href="tel:+33787610707">Appeler 07 87 61 07 07</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="po-plein ecran" id="debut">
+  <figure class="media po-plein-media" data-iris-centre data-fx="parallaxe" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grande-plage-palais-mobile-640.webp 640w, /assets/images/grande-plage-palais-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grande-plage-palais-1280.webp" srcset="/assets/images/grande-plage-palais-640.webp 640w, /assets/images/grande-plage-palais-1280.webp 1280w, /assets/images/grande-plage-palais-1920.webp 1920w" sizes="100vw" alt="La Grande Plage au couchant, l&#39;Hôtel du Palais et la résidence Victoria Surf" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="po-plein-carte fond-bleu">
+    <p class="surtitre po-surtitre">Biarritz &amp; accès</p>
+    <h1 class="po-titre"><span class="po-ligne"><span>Ici, tout se fait à pied</span></span></h1>
+    <p class="po-cote">La résidence Victoria Surf donne sur la Grande Plage, à deux pas du Casino, de la mairie et de l&#39;office de tourisme.</p>
+    <p class="po-bloc po-actions">
+      <a class="bouton" href="#venir" data-action-principale data-sans-transition>Comment venir</a>
+      <span class="po-info" data-info-cle>Gare à 3,5 km · aéroport à 3,4 km</span>
+    </p>
+  </div>
+</section>
+<section class="venir conteneur" id="venir" aria-labelledby="venir-titre">
+  <div class="section-tete">
+    <p class="surtitre" data-anime>Venir</p>
+    <h2 id="venir-titre" data-anime="lignes">Train, avion, voiture</h2>
+  </div>
+  <div class="venir-grille">
+    <ul class="venir-cartes" data-anime="cascade">
+      <li class="venir-carte"><p class="venir-mode">Train</p><h3>Gare de Biarritz</h3><p class="venir-distance">3,5 km</p><ul><li>Paris-Montparnasse : 4 h</li><li>Bordeaux : 2 h</li><li>Toulouse : 2 h 30</li><li>San Sebastián : 1 h</li></ul><p class="venir-bus">Bus 5 (12 min) ou 12 (17 min), directs</p></li><li class="venir-carte"><p class="venir-mode">Avion</p><h3>Aéroport de Biarritz</h3><p class="venir-distance">3,4 km</p><ul><li>14 destinations en direct</li></ul><p class="venir-bus">Bus 11, direct, 16 min</p></li><li class="venir-carte"><p class="venir-mode">Voiture</p><h3>A63 et A64</h3><p class="venir-distance">Sortie 4</p><ul><li>Arrêt minute devant le porche pour décharger</li></ul><p class="venir-bus">Stationnement : voir plus bas</p></li><li class="venir-carte"><p class="venir-mode">Taxi</p><h3>Atlantic Taxis</h3><p class="venir-distance">05 59 03 18 18</p><ul><li>Ou le transfert d&#39;OCEAN 7, de 15 à 25 €</li></ul><p class="venir-bus">Transfert de jour offert au-delà de 7 jours</p></li>
+    </ul>
+    <div class="trajets" data-effet="trajets-train" data-visuel>
+      <h3>En train jusqu&#39;à Biarritz</h3>
+      <ol><li style="--l:100"><span class="trajet-ville">Paris</span><span class="trajet-voie" aria-hidden="true"><i class="trajet-train"></i></span><span class="trajet-duree">4 h</span></li><li style="--l:63"><span class="trajet-ville">Toulouse</span><span class="trajet-voie" aria-hidden="true"><i class="trajet-train"></i></span><span class="trajet-duree">2 h 30</span></li><li style="--l:50"><span class="trajet-ville">Bordeaux</span><span class="trajet-voie" aria-hidden="true"><i class="trajet-train"></i></span><span class="trajet-duree">2 h</span></li><li style="--l:25"><span class="trajet-ville">San Sebastián</span><span class="trajet-voie" aria-hidden="true"><i class="trajet-train"></i></span><span class="trajet-duree">1 h</span></li></ol>
+    </div>
+  </div>
+</section>
+<section class="ondes-section fond-bleu" id="a-pied" aria-labelledby="ondes-titre">
+  <div class="conteneur ondes-grille">
+    <div>
+      <p class="surtitre" data-anime>À pied depuis la résidence</p>
+      <h2 id="ondes-titre" data-anime="lignes">De 0 à 1,5 km</h2>
+      <p data-anime>Les distances données par OCEAN 7, depuis le porche de la résidence.</p>
+      <ol class="ondes-liste" data-anime="cascade"><li><span class="ondes-num">1</span><span>Piscine municipale</span><strong>50 m</strong></li><li><span class="ondes-num">2</span><span>Office de tourisme</span><strong>100 m</strong></li><li><span class="ondes-num">3</span><span>Théâtre Le Petit Bijou</span><strong>150 m</strong></li><li><span class="ondes-num">4</span><span>Église orthodoxe Saint-Alexandre</span><strong>200 m</strong></li><li><span class="ondes-num">5</span><span>Casino Barrière</span><strong>250 m</strong></li><li><span class="ondes-num">6</span><span>Gare du Midi</span><strong>600 m</strong></li><li><span class="ondes-num">7</span><span>Église Sainte-Eugénie</span><strong>700 m</strong></li><li><span class="ondes-num">8</span><span>Aquarium</span><strong>1,1 km</strong></li><li><span class="ondes-num">9</span><span>Phare de Biarritz</span><strong>1,2 km</strong></li><li><span class="ondes-num">10</span><span>Golf de Biarritz</span><strong>1,3 km</strong></li><li><span class="ondes-num">11</span><span>Rocher de la Vierge</span><strong>1,4 km</strong></li><li><span class="ondes-num">12</span><span>Côte des Basques</span><strong>1,5 km</strong></li></ol>
+    </div>
+    <div class="ondes" data-effet="ondes-distances">
+      <svg viewBox="0 0 400 400" aria-hidden="true" focusable="false" data-audit-ignorer><g class="ondes-cercles"><circle cx="200" cy="200" r="72.7"/><circle cx="200" cy="200" r="131.3"/><circle cx="200" cy="200" r="190.0"/></g><g class="ondes-anneaux"><circle cx="200" cy="200" r="190" style="--k:0"/><circle cx="200" cy="200" r="190" style="--k:1"/><circle cx="200" cy="200" r="190" style="--k:2"/></g><g class="ondes-points"><g class="ondes-point" style="--i:1"><circle cx="182.8" cy="190.1" r="11"/><text x="182.8" y="194.1" text-anchor="middle">1</text></g><g class="ondes-point" style="--i:2"><circle cx="186.1" cy="178.4" r="11"/><text x="186.1" y="182.4" text-anchor="middle">2</text></g><g class="ondes-point" style="--i:3"><circle cx="197" cy="168.5" r="11"/><text x="197" y="172.5" text-anchor="middle">3</text></g><g class="ondes-point" style="--i:4"><circle cx="213.9" cy="165.2" r="11"/><text x="213.9" y="169.2" text-anchor="middle">4</text></g><g class="ondes-point" style="--i:5"><circle cx="232.7" cy="171.6" r="11"/><text x="232.7" y="175.6" text-anchor="middle">5</text></g><g class="ondes-point" style="--i:6"><circle cx="282" cy="180.1" r="11"/><text x="282" y="184.1" text-anchor="middle">6</text></g><g class="ondes-point" style="--i:7"><circle cx="293.4" cy="222.7" r="11"/><text x="293.4" y="226.7" text-anchor="middle">7</text></g><g class="ondes-point" style="--i:8"><circle cx="308.1" cy="293.7" r="11"/><text x="308.1" y="297.7" text-anchor="middle">8</text></g><g class="ondes-point" style="--i:9"><circle cx="257.5" cy="343.7" r="11"/><text x="257.5" y="347.7" text-anchor="middle">9</text></g><g class="ondes-point" style="--i:10"><circle cx="184.2" cy="365.8" r="11"/><text x="184.2" y="369.8" text-anchor="middle">10</text></g><g class="ondes-point" style="--i:11"><circle cx="103.6" cy="350" r="11"/><text x="103.6" y="354" text-anchor="middle">11</text></g><g class="ondes-point" style="--i:12"><circle cx="35.5" cy="295" r="11"/><text x="35.5" y="299" text-anchor="middle">12</text></g></g><circle class="ondes-centre" cx="200" cy="200" r="12"/></svg>
+      <p class="ondes-legende"><span>500 m</span><span>1 km</span><span>1,5 km</span></p>
+    </div>
+  </div>
+</section>
+<section class="garer conteneur" id="stationner" aria-labelledby="garer-titre">
+  <div class="garer-texte">
+    <p class="surtitre" data-anime>Stationner</p>
+    <h2 id="garer-titre" data-anime="lignes">Où laisser la voiture</h2>
+    <p data-anime>Arrêt minute devant le porche, feux de détresse, pour décharger les bagages. En juillet et en août, le parking de la résidence est presque impossible : venir en train est plus simple.</p>
+  </div>
+  <ul class="garer-liste" data-anime="cascade"><li><span class="garer-p" aria-hidden="true">P1</span><div><h3>Devant le porche</h3><p>2 × 2 places, gratuites la première heure</p></div></li><li><span class="garer-p" aria-hidden="true">P2</span><div><h3>Quartier Saint-Charles</h3><p>Gratuit, à moins de 10 min à pied</p></div></li><li><span class="garer-p" aria-hidden="true">P3</span><div><h3>Parking de la Grande Plage</h3><p>Couvert, au pied de la résidence</p></div></li><li><span class="garer-p" aria-hidden="true">P4</span><div><h3>Parking du Casino</h3><p>À 290 m, bornes de recharge</p></div></li><li><span class="garer-p" aria-hidden="true">P5</span><div><h3>Parking de la résidence</h3><p>Sur disponibilité d&#39;octobre à mi-mai, via des partenaires</p></div></li></ul>
+</section>
+<section class="deplacer fond-sable" id="se-deplacer" aria-labelledby="deplacer-titre">
+  <div class="conteneur">
+    <p class="surtitre" data-anime>Se déplacer</p>
+    <h2 id="deplacer-titre" data-anime="lignes">Sans voiture, sans souci</h2>
+    <ul class="deplacer-grille" data-anime="cascade"><li><h3>À pied</h3><p>Tout Biarritz se fait à pied. L&#39;office de tourisme est à 100 m.</p></li><li><h3>Bus Txik Txak</h3><p>Arrêt « Le Palais » devant la résidence : lignes 5, 11, 12 et T1. Navettes gratuites N4 et N5.</p></li><li><h3>Vélos</h3><p>Vélibleu en libre-service, stations Mairie et Floquet. Locations de vélos et scooters dans le quartier.</p></li><li><h3>Plus loin</h3><p>Bayonne en T1 (34 min), Saint-Jean-de-Luz (45 min) et Hendaye (54 min) en bus puis TER.</p></li></ul>
+  </div>
+</section>
+<section class="visites conteneur" id="visites" aria-labelledby="visites-titre">
+  <p class="surtitre" data-anime>Idées de sorties</p>
+  <h2 id="visites-titre" data-anime="lignes">À voir autour</h2>
+  <ul class="visites-grille"><li class="visite"><figure class="media visite-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/phare-rocher-1168.webp" srcset="/assets/images/phare-rocher-480.webp 480w, /assets/images/phare-rocher-640.webp 640w, /assets/images/phare-rocher-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 25vw" alt="Le phare de Biarritz au-dessus des rochers" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Le phare</h3><p>1,2 km à pied, ou bus 12.</p></li><li class="visite"><figure class="media visite-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/palais-or-1168.webp" srcset="/assets/images/palais-or-480.webp 480w, /assets/images/palais-or-640.webp 640w, /assets/images/palais-or-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 25vw" alt="La façade de l&#39;Hôtel du Palais au soleil du soir" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>L&#39;Hôtel du Palais</h3><p>Sur la Grande Plage, à deux pas.</p></li><li class="visite"><figure class="media visite-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/eglise-orthodoxe-1168.webp" srcset="/assets/images/eglise-orthodoxe-480.webp 480w, /assets/images/eglise-orthodoxe-640.webp 640w, /assets/images/eglise-orthodoxe-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 25vw" alt="L&#39;église orthodoxe Saint-Alexandre" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Saint-Alexandre</h3><p>L&#39;église orthodoxe, à 200 m.</p></li><li class="visite"><figure class="media visite-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/rocher-vierge-1168.webp" srcset="/assets/images/rocher-vierge-480.webp 480w, /assets/images/rocher-vierge-640.webp 640w, /assets/images/rocher-vierge-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 25vw" alt="Le Rocher de la Vierge et la côte rocheuse" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Le Rocher de la Vierge</h3><p>1,4 km le long du littoral.</p></li><li class="visite"><figure class="media visite-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/montagne-basque-1168.webp" srcset="/assets/images/montagne-basque-480.webp 480w, /assets/images/montagne-basque-640.webp 640w, /assets/images/montagne-basque-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 25vw" alt="Crêtes vertes de la montagne basque" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>La montagne basque</h3><p>Train de la Rhune à 28 km.</p></li></ul>
+</section>
+<section class="bande-fin conteneur" id="fin" aria-labelledby="fin-titre">
+  <div class="bande-fin-carte bande-fin-carte--bleu fond-bleu">
+    <div><h2 id="fin-titre" data-anime="lignes">Le 7e étage vous attend</h2><p>Arrivée autonome dès 15 h, à l&#39;heure de votre choix.</p></div>
+    <a href="/reserver#demande" class="bouton" data-libelle="Réserver">Réserver mes dates</a>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-clair.svg" alt="OCEAN 7" width="120" height="103" loading="lazy">
+      <p>21 Ter avenue Édouard VII, 64200 Biarritz</p>
+      <p>Français, English, Русский</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/appartement" data-libelle="L&#39;appartement">L&#39;appartement</a></li><li><a href="/biarritz-acces" data-libelle="Biarritz &amp; accès" aria-current="page">Biarritz &amp; accès</a></li><li><a href="/hotes-avis" data-libelle="Hôtes &amp; avis">Hôtes &amp; avis</a></li><li><a href="/reserver" data-libelle="Réserver">Réserver</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Contact</strong></p>
+      <ul>
+        <li><a href="tel:+33787610707">07 87 61 07 07 (FR, EN)</a></li>
+        <li><a href="tel:+33787237106">07 87 23 71 06 (FR, RU)</a></li>
+        <li><a href="mailto:info@ocean7.fr">info@ocean7.fr</a></li>
+        <li><a href="https://www.instagram.com/biarritz_ocean7/" target="_blank" rel="noopener" aria-label="Instagram @biarritz_ocean7, s&#39;ouvre dans un nouvel onglet">Instagram @biarritz_ocean7</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette : les réservations et formulaires sont simulés, rien n&#39;est envoyé.</p><p>Mentions légales · Politique de confidentialité : à compléter</p><p>© OCEAN 7</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33787610707">Appeler</a>
+  <a class="bouton" href="/reserver#demande" data-libelle="Réserver">Réserver</a>
+</div>
+</body>
+</html>

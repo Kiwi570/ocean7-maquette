@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  20/22
+  fait en 33 s
+… mesures:balayage
+  fait en 13 s
+… mouvement
+  fait en 35 s
+
+Échecs : 0 · À regarder : 8 · Non lancé : 0
+Rapport : /home/claude/projet/ocean7-maquette/_audit/rapport/rapport.md (passe 20261205-143005-standard-cible-partiel)

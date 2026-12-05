@@ -1,0 +1,18 @@
+{
+ "id": "20261205-142518-standard-cible-partiel",
+ "date": "2026-12-05T14:29:28.599Z",
+ "niveau": "standard",
+ "pages": "/,/hotes-avis",
+ "etapes": [
+  "ouverture",
+  "films",
+  "mouvement",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}
