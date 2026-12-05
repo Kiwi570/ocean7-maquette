@@ -62,6 +62,12 @@
           "budget": 5,
           "debut": "2026-12-05T15:31:00+01:00",
           "fin": "2026-12-05T15:38:00+01:00"
+        },
+        {
+          "etape": "audit complet de la version validée",
+          "budget": 45,
+          "debut": "2026-12-05T15:35:00+01:00",
+          "fin": "2026-12-05T15:56:00+01:00"
         }
       ],
       "attentes": [
@@ -88,10 +94,10 @@
       },
       "wouhaou": null,
       "audit": {
-        "niveau": "standard, passe des formats (complet sur mesures et écran) et passes ciblées",
+        "niveau": "standard, passe des formats, passes ciblées, puis audit complet à la validation (0 échec)",
         "echecsPremierPassage": 91,
-        "passes": 8,
-        "minutesDePasses": 62,
+        "passes": 9,
+        "minutesDePasses": 84,
         "relances": 6,
         "corrections": [
           "masques des lignes de titre ouverts après l'arrivée",
